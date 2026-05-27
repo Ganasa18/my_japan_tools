@@ -52,3 +52,7 @@ app.*.map.json
 # Ignore text & markdown
 *.txt
 *.md
+
+# Private paid assets
+assets/2d/
+/assets/2d/
