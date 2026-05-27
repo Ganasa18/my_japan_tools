@@ -1,0 +1,5898 @@
+[
+  {
+    "kanji": "会",
+    "level": "N4",
+    "meaning": "meeting / meet",
+    "meaning_id": "pertemuan / bertemu",
+    "on_yomi": "カイ、エ",
+    "kun_yomi": "あ.う",
+    "mnemonic_scene": "a roof covering people gathering together for a meeting",
+    "radical": {
+      "character": "人",
+      "name": "person",
+      "name_id": "orang",
+      "radical_number": 9,
+      "stroke_count": 2,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "人",
+        "role": "semantic",
+        "meaning": "person/people",
+        "position": "top"
+      },
+      {
+        "character": "云",
+        "role": "phonetic",
+        "reading_hint": "ウン/コン",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "会議",
+      "会社"
+    ]
+  },
+  {
+    "kanji": "同",
+    "level": "N4",
+    "meaning": "same / agree",
+    "meaning_id": "sama / setuju",
+    "on_yomi": "ドウ",
+    "kun_yomi": "おな.じ",
+    "mnemonic_scene": "a mouth repeating the same word in agreement",
+    "radical": {
+      "character": "口",
+      "name": "mouth",
+      "name_id": "mulut",
+      "radical_number": 30,
+      "stroke_count": 3,
+      "position": "enclosure"
+    },
+    "components": [
+      {
+        "character": "冂",
+        "role": "semantic",
+        "meaning": "boundary/enclosure",
+        "position": "outer"
+      },
+      {
+        "character": "一",
+        "role": "semantic",
+        "meaning": "unity/sameness",
+        "position": "inside"
+      },
+      {
+        "character": "口",
+        "role": "phonetic",
+        "reading_hint": "コウ/ク",
+        "position": "inside"
+      }
+    ],
+    "example_words": [
+      "同じ",
+      "同意"
+    ]
+  },
+  {
+    "kanji": "事",
+    "level": "N4",
+    "meaning": "matter / thing / fact",
+    "meaning_id": "perkara / hal / fakta",
+    "on_yomi": "ジ、ズ",
+    "kun_yomi": "こと",
+    "mnemonic_scene": "a hand holding a brush writing down important matters",
+    "radical": {
+      "character": "亅",
+      "name": "hook",
+      "name_id": "kait",
+      "radical_number": 6,
+      "stroke_count": 1,
+      "position": "center"
+    },
+    "components": [
+      {
+        "character": "史",
+        "role": "semantic",
+        "meaning": "history/record of events",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "事",
+      "用事"
+    ]
+  },
+  {
+    "kanji": "自",
+    "level": "N4",
+    "meaning": "oneself / self",
+    "meaning_id": "diri sendiri",
+    "on_yomi": "ジ、シ",
+    "kun_yomi": "みずか.ら",
+    "mnemonic_scene": "a person looking at their own reflection in a mirror",
+    "radical": {
+      "character": "自",
+      "name": "self",
+      "name_id": "diri",
+      "radical_number": 132,
+      "stroke_count": 6,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "自",
+        "role": "both",
+        "meaning": "nose → self (ancient concept: pointing to nose = 'me')",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "自分",
+      "自然"
+    ]
+  },
+  {
+    "kanji": "社",
+    "level": "N4",
+    "meaning": "company / society / shrine",
+    "meaning_id": "perusahaan / masyarakat / kuil",
+    "on_yomi": "シャ",
+    "kun_yomi": "やしろ",
+    "mnemonic_scene": "an altar with spirits gathering, representing society",
+    "radical": {
+      "character": "示",
+      "name": "altar",
+      "name_id": "altar",
+      "radical_number": 113,
+      "stroke_count": 5,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "示",
+        "role": "semantic",
+        "meaning": "spirit/altar/ritual",
+        "position": "left"
+      },
+      {
+        "character": "土",
+        "role": "phonetic",
+        "reading_hint": "ド/ト",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "会社",
+      "社会"
+    ]
+  },
+  {
+    "kanji": "発",
+    "level": "N4",
+    "meaning": "departure / emit / start",
+    "meaning_id": "keberangkatan / memancarkan / mulai",
+    "on_yomi": "ハツ、ホツ",
+    "kun_yomi": "た.つ",
+    "mnemonic_scene": "arrows launching from a bow, starting a journey",
+    "radical": {
+      "character": "癶",
+      "name": "dotted tent",
+      "name_id": "tenda_berbintik",
+      "radical_number": 105,
+      "stroke_count": 5,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "癶",
+        "role": "semantic",
+        "meaning": "feet stepping / departure",
+        "position": "top"
+      },
+      {
+        "character": "弓",
+        "role": "semantic",
+        "meaning": "bow / launch",
+        "position": "middle"
+      },
+      {
+        "character": "殳",
+        "role": "phonetic",
+        "reading_hint": "シュ/ホツ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "出発",
+      "発表"
+    ]
+  },
+  {
+    "kanji": "者",
+    "level": "N4",
+    "meaning": "person / someone",
+    "meaning_id": "orang / seseorang",
+    "on_yomi": "シャ",
+    "kun_yomi": "もの",
+    "mnemonic_scene": "an old person with a white beard, wise and experienced",
+    "radical": {
+      "character": "老",
+      "name": "old",
+      "name_id": "tua",
+      "radical_number": 125,
+      "stroke_count": 4,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "耂",
+        "role": "semantic",
+        "meaning": "old/elder",
+        "position": "top"
+      },
+      {
+        "character": "日",
+        "role": "phonetic",
+        "reading_hint": "ニチ/ジツ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "医者",
+      "作者"
+    ]
+  },
+  {
+    "kanji": "地",
+    "level": "N4",
+    "meaning": "ground / earth",
+    "meaning_id": "tanah / bumi",
+    "on_yomi": "チ、ジ",
+    "kun_yomi": "",
+    "mnemonic_scene": "earth rising up with plants growing from soil",
+    "radical": {
+      "character": "土",
+      "name": "earth",
+      "name_id": "tanah",
+      "radical_number": 32,
+      "stroke_count": 3,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "土",
+        "role": "semantic",
+        "meaning": "earth/soil",
+        "position": "left"
+      },
+      {
+        "character": "也",
+        "role": "phonetic",
+        "reading_hint": "ヤ/ダ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "地面",
+      "土地"
+    ]
+  },
+  {
+    "kanji": "業",
+    "level": "N4",
+    "meaning": "business / work / study",
+    "meaning_id": "bisnis / pekerjaan / studi",
+    "on_yomi": "ギョウ、ゴウ",
+    "kun_yomi": "わざ",
+    "mnemonic_scene": "a craftsman working diligently at their trade",
+    "radical": {
+      "character": "木",
+      "name": "tree",
+      "name_id": "pohon",
+      "radical_number": 75,
+      "stroke_count": 4,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "丵",
+        "role": "semantic",
+        "meaning": "cluster of tools / craft",
+        "position": "top"
+      },
+      {
+        "character": "木",
+        "role": "semantic",
+        "meaning": "wood/material for work",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "仕事",
+      "勉強"
+    ]
+  },
+  {
+    "kanji": "方",
+    "level": "N4",
+    "meaning": "direction / person / way",
+    "meaning_id": "arah / orang / cara",
+    "on_yomi": "ホウ",
+    "kun_yomi": "かた",
+    "mnemonic_scene": "a compass pointing direction with a person walking that way",
+    "radical": {
+      "character": "方",
+      "name": "direction",
+      "name_id": "arah",
+      "radical_number": 70,
+      "stroke_count": 4,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "方",
+        "role": "both",
+        "meaning": "direction / square / method",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "方法",
+      "方"
+    ]
+  },
+  {
+    "kanji": "新",
+    "level": "N4",
+    "meaning": "new",
+    "meaning_id": "baru",
+    "on_yomi": "シン",
+    "kun_yomi": "あたら.しい、あら.た",
+    "mnemonic_scene": "a tree with fresh green leaves sprouting anew",
+    "radical": {
+      "character": "斤",
+      "name": "axe",
+      "name_id": "kapak",
+      "radical_number": 69,
+      "stroke_count": 4,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "辛",
+        "role": "phonetic",
+        "reading_hint": "シン",
+        "position": "left"
+      },
+      {
+        "character": "木",
+        "role": "semantic",
+        "meaning": "tree / new growth",
+        "position": "bottom-left"
+      },
+      {
+        "character": "斤",
+        "role": "semantic",
+        "meaning": "axe / cut down old → make new",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "新しい",
+      "新聞"
+    ]
+  },
+  {
+    "kanji": "場",
+    "level": "N4",
+    "meaning": "place / location",
+    "meaning_id": "tempat / lokasi",
+    "on_yomi": "ジョウ",
+    "kun_yomi": "ば",
+    "mnemonic_scene": "earth with people gathering at a specific location",
+    "radical": {
+      "character": "土",
+      "name": "earth",
+      "name_id": "tanah",
+      "radical_number": 32,
+      "stroke_count": 3,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "土",
+        "role": "semantic",
+        "meaning": "earth/ground/place",
+        "position": "left"
+      },
+      {
+        "character": "昜",
+        "role": "phonetic",
+        "reading_hint": "ヨウ/ジョウ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "場所",
+      "会場"
+    ]
+  },
+  {
+    "kanji": "員",
+    "level": "N4",
+    "meaning": "member / employee",
+    "meaning_id": "anggota / karyawan",
+    "on_yomi": "イン",
+    "kun_yomi": "",
+    "mnemonic_scene": "a mouth speaking for a group, representing membership",
+    "radical": {
+      "character": "口",
+      "name": "mouth",
+      "name_id": "mulut",
+      "radical_number": 30,
+      "stroke_count": 3,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "口",
+        "role": "semantic",
+        "meaning": "mouth / person who speaks",
+        "position": "bottom"
+      },
+      {
+        "character": "鼎",
+        "role": "phonetic",
+        "reading_hint": "イン/テイ",
+        "position": "top"
+      }
+    ],
+    "example_words": [
+      "会員",
+      "社員"
+    ]
+  },
+  {
+    "kanji": "開",
+    "level": "N4",
+    "meaning": "open / unfold",
+    "meaning_id": "membuka / развернуть",
+    "on_yomi": "カイ",
+    "kun_yomi": "ひら.く、あ.ける",
+    "mnemonic_scene": "a gate with two hands pushing it open",
+    "radical": {
+      "character": "門",
+      "name": "gate",
+      "name_id": "gerbang",
+      "radical_number": 169,
+      "stroke_count": 8,
+      "position": "enclosure"
+    },
+    "components": [
+      {
+        "character": "門",
+        "role": "semantic",
+        "meaning": "gate/door",
+        "position": "enclosure"
+      },
+      {
+        "character": "开",
+        "role": "phonetic",
+        "reading_hint": "カイ",
+        "position": "inside"
+      }
+    ],
+    "example_words": [
+      "開く",
+      "開始"
+    ]
+  },
+  {
+    "kanji": "力",
+    "level": "N4",
+    "meaning": "power / strength",
+    "meaning_id": "kekuatan / tenaga",
+    "on_yomi": "リョク、リキ",
+    "kun_yomi": "ちから",
+    "mnemonic_scene": "a muscular arm flexing with visible strength",
+    "radical": {
+      "character": "力",
+      "name": "power",
+      "name_id": "kekuatan",
+      "radical_number": 19,
+      "stroke_count": 2,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "力",
+        "role": "both",
+        "meaning": "muscle / strength / effort",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "力",
+      "努力"
+    ]
+  },
+  {
+    "kanji": "問",
+    "level": "N4",
+    "meaning": "question / ask / problem",
+    "meaning_id": "pertanyaan / bertanya / masalah",
+    "on_yomi": "モン",
+    "kun_yomi": "と.う",
+    "mnemonic_scene": "a gate with a mouth asking questions inside",
+    "radical": {
+      "character": "門",
+      "name": "gate",
+      "name_id": "gerbang",
+      "radical_number": 169,
+      "stroke_count": 8,
+      "position": "enclosure"
+    },
+    "components": [
+      {
+        "character": "門",
+        "role": "semantic",
+        "meaning": "gate / entrance for inquiry",
+        "position": "enclosure"
+      },
+      {
+        "character": "口",
+        "role": "semantic",
+        "meaning": "mouth / asking",
+        "position": "inside"
+      }
+    ],
+    "example_words": [
+      "質問",
+      "問題"
+    ]
+  },
+  {
+    "kanji": "代",
+    "level": "N4",
+    "meaning": "substitute / change / generation",
+    "meaning_id": "pengganti / perubahan / generasi",
+    "on_yomi": "ダイ、タイ",
+    "kun_yomi": "か.わる、か.える",
+    "mnemonic_scene": "a person stepping forward to take another's place",
+    "radical": {
+      "character": "人",
+      "name": "person",
+      "name_id": "orang",
+      "radical_number": 9,
+      "stroke_count": 2,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "人",
+        "role": "semantic",
+        "meaning": "person / human agent",
+        "position": "left"
+      },
+      {
+        "character": "弋",
+        "role": "phonetic",
+        "reading_hint": "ヨク/タイ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "時代",
+      "代わる"
+    ]
+  },
+  {
+    "kanji": "明",
+    "level": "N4",
+    "meaning": "bright / light / clear",
+    "meaning_id": "terang / cahaya / jelas",
+    "on_yomi": "メイ、ミョウ",
+    "kun_yomi": "あ.かり、あか.るい",
+    "mnemonic_scene": "sun and moon together creating bright daylight",
+    "radical": {
+      "character": "日",
+      "name": "sun",
+      "name_id": "matahari",
+      "radical_number": 72,
+      "stroke_count": 4,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "日",
+        "role": "semantic",
+        "meaning": "sun / daylight",
+        "position": "left"
+      },
+      {
+        "character": "月",
+        "role": "semantic",
+        "meaning": "moon / night light → combined = bright",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "明るい",
+      "明日"
+    ]
+  },
+  {
+    "kanji": "動",
+    "level": "N4",
+    "meaning": "move / motion",
+    "meaning_id": "bergerak / gerakan",
+    "on_yomi": "ドウ",
+    "kun_yomi": "うご.く",
+    "mnemonic_scene": "heavy weight being moved with effort and power",
+    "radical": {
+      "character": "力",
+      "name": "power",
+      "name_id": "kekuatan",
+      "radical_number": 19,
+      "stroke_count": 2,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "重",
+        "role": "phonetic",
+        "reading_hint": "ジュウ/ドウ",
+        "position": "left"
+      },
+      {
+        "character": "力",
+        "role": "semantic",
+        "meaning": "power / effort to move",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "動く",
+      "運動"
+    ]
+  },
+  {
+    "kanji": "京",
+    "level": "N4",
+    "meaning": "capital / metropolis",
+    "meaning_id": "ibu kota / metropolitan",
+    "on_yomi": "キョウ、ケイ",
+    "kun_yomi": "みやこ",
+    "mnemonic_scene": "a tall tower marking the center of a capital city",
+    "radical": {
+      "character": "亠",
+      "name": "lid",
+      "name_id": "tutup",
+      "radical_number": 6,
+      "stroke_count": 2,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "亠",
+        "role": "semantic",
+        "meaning": "roof / high place",
+        "position": "top"
+      },
+      {
+        "character": "口",
+        "role": "semantic",
+        "meaning": "population / city center",
+        "position": "middle"
+      },
+      {
+        "character": "小",
+        "role": "phonetic",
+        "reading_hint": "ショウ/キョウ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "東京",
+      "京都"
+    ]
+  },
+  {
+    "kanji": "通",
+    "level": "N4",
+    "meaning": "pass through / commute / traffic",
+    "meaning_id": "melewati / komuter / lalu lintas",
+    "on_yomi": "ツウ、ツ",
+    "kun_yomi": "とお.る、かよ.う",
+    "mnemonic_scene": "a road with a walking person passing through a gate",
+    "radical": {
+      "character": "辵",
+      "name": "walk",
+      "name_id": "berjalan",
+      "radical_number": 162,
+      "stroke_count": 3,
+      "position": "bottom-left"
+    },
+    "components": [
+      {
+        "character": "甬",
+        "role": "phonetic",
+        "reading_hint": "ヨウ/ツウ",
+        "position": "right"
+      },
+      {
+        "character": "辶",
+        "role": "semantic",
+        "meaning": "walk / movement / path",
+        "position": "bottom-left"
+      }
+    ],
+    "example_words": [
+      "通う",
+      "交通"
+    ]
+  },
+  {
+    "kanji": "理",
+    "level": "N4",
+    "meaning": "logic / reason / truth",
+    "meaning_id": "logika / alasan / kebenaran",
+    "on_yomi": "リ",
+    "kun_yomi": "",
+    "mnemonic_scene": "jade stones arranged in logical order on a table",
+    "radical": {
+      "character": "玉",
+      "name": "jade",
+      "name_id": "giok",
+      "radical_number": 96,
+      "stroke_count": 5,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "玉",
+        "role": "semantic",
+        "meaning": "jade / precious thing to organize",
+        "position": "left"
+      },
+      {
+        "character": "里",
+        "role": "phonetic",
+        "reading_hint": "リ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "理由",
+      "理解"
+    ]
+  },
+  {
+    "kanji": "体",
+    "level": "N4",
+    "meaning": "body / substance",
+    "meaning_id": "tubuh / substansi",
+    "on_yomi": "タイ、テイ",
+    "kun_yomi": "からだ",
+    "mnemonic_scene": "a person standing with their physical body visible",
+    "radical": {
+      "character": "人",
+      "name": "person",
+      "name_id": "orang",
+      "radical_number": 9,
+      "stroke_count": 2,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "人",
+        "role": "semantic",
+        "meaning": "person / human form",
+        "position": "left"
+      },
+      {
+        "character": "本",
+        "role": "phonetic",
+        "reading_hint": "ホン/タイ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "体",
+      "体育"
+    ]
+  },
+  {
+    "kanji": "主",
+    "level": "N4",
+    "meaning": "master / main / principal",
+    "meaning_id": "tuan / utama / pokok",
+    "on_yomi": "シュ、ス",
+    "kun_yomi": "ぬし、おも",
+    "mnemonic_scene": "a lamp shining light on the main subject",
+    "radical": {
+      "character": "丶",
+      "name": "dot",
+      "name_id": "titik",
+      "radical_number": 3,
+      "stroke_count": 1,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "丶",
+        "role": "semantic",
+        "meaning": "dot / focal point",
+        "position": "top"
+      },
+      {
+        "character": "王",
+        "role": "semantic",
+        "meaning": "king / master",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "主人",
+      "主要"
+    ]
+  },
+  {
+    "kanji": "題",
+    "level": "N4",
+    "meaning": "topic / subject / title",
+    "meaning_id": "topik / subjek / judul",
+    "on_yomi": "ダイ",
+    "kun_yomi": "",
+    "mnemonic_scene": "a page with a title written at the top",
+    "radical": {
+      "character": "頁",
+      "name": "leaf",
+      "name_id": "daun",
+      "radical_number": 181,
+      "stroke_count": 9,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "是",
+        "role": "phonetic",
+        "reading_hint": "ゼ/ダイ",
+        "position": "left"
+      },
+      {
+        "character": "頁",
+        "role": "semantic",
+        "meaning": "head / page / document",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "問題",
+      "題材"
+    ]
+  },
+  {
+    "kanji": "意",
+    "level": "N4",
+    "meaning": "idea / mind / thought",
+    "meaning_id": "ide / pikiran / pemikiran",
+    "on_yomi": "イ",
+    "kun_yomi": "",
+    "mnemonic_scene": "a heart with sound waves representing thoughts",
+    "radical": {
+      "character": "心",
+      "name": "heart",
+      "name_id": "hati",
+      "radical_number": 61,
+      "stroke_count": 4,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "音",
+        "role": "phonetic",
+        "reading_hint": "オン/イン",
+        "position": "top"
+      },
+      {
+        "character": "心",
+        "role": "semantic",
+        "meaning": "heart / mind / emotion",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "意見",
+      "意味"
+    ]
+  },
+  {
+    "kanji": "不",
+    "level": "N4",
+    "meaning": "negative / not / un-",
+    "meaning_id": "negatif / tidak / un-",
+    "on_yomi": "フ、ブ",
+    "kun_yomi": "",
+    "mnemonic_scene": "a person shaking their head saying 'no'",
+    "radical": {
+      "character": "一",
+      "name": "one",
+      "name_id": "satu",
+      "radical_number": 1,
+      "stroke_count": 1,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "不",
+        "role": "both",
+        "meaning": "negation / denial",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "不便",
+      "不安"
+    ]
+  },
+  {
+    "kanji": "作",
+    "level": "N4",
+    "meaning": "make / create / produce",
+    "meaning_id": "membuat / menciptakan / memproduksi",
+    "on_yomi": "サク、サ",
+    "kun_yomi": "つく.る",
+    "mnemonic_scene": "a person working with tools to create something",
+    "radical": {
+      "character": "人",
+      "name": "person",
+      "name_id": "orang",
+      "radical_number": 9,
+      "stroke_count": 2,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "人",
+        "role": "semantic",
+        "meaning": "person / human agent",
+        "position": "left"
+      },
+      {
+        "character": "乍",
+        "role": "phonetic",
+        "reading_hint": "サ/サク",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "作る",
+      "作品"
+    ]
+  },
+  {
+    "kanji": "用",
+    "level": "N4",
+    "meaning": "use / utilize / business",
+    "meaning_id": "menggunakan / memanfaatkan / urusan",
+    "on_yomi": "ヨウ",
+    "kun_yomi": "もち.いる",
+    "mnemonic_scene": "a hand holding a tool being used for work",
+    "radical": {
+      "character": "用",
+      "name": "use",
+      "name_id": "guna",
+      "radical_number": 101,
+      "stroke_count": 5,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "用",
+        "role": "both",
+        "meaning": "use / function / purpose",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "使う",
+      "用事"
+    ]
+  },
+  {
+    "kanji": "度",
+    "level": "N4",
+    "meaning": "degree / time / occurrence",
+    "meaning_id": "derajat / kali / kejadian",
+    "on_yomi": "ド、タク",
+    "kun_yomi": "たび",
+    "mnemonic_scene": "a thermometer showing degrees of temperature",
+    "radical": {
+      "character": "广",
+      "name": "dotted cliff",
+      "name_id": "tebing",
+      "radical_number": 53,
+      "stroke_count": 3,
+      "position": "top-left"
+    },
+    "components": [
+      {
+        "character": "广",
+        "role": "semantic",
+        "meaning": "shelter / space for measurement",
+        "position": "top-left"
+      },
+      {
+        "character": "廿",
+        "role": "phonetic",
+        "reading_hint": "ネン/ド",
+        "position": "inside"
+      },
+      {
+        "character": "又",
+        "role": "semantic",
+        "meaning": "again / repetition → count occurrences",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "何度",
+      "温度"
+    ]
+  },
+  {
+    "kanji": "返",
+    "level": "N4",
+    "meaning": "return / give back",
+    "meaning_id": "kembali / mengembalikan",
+    "on_yomi": "ヘン",
+    "kun_yomi": "かえ.す、かえ.る",
+    "mnemonic_scene": "a person walking back along a path, returning home",
+    "radical": {
+      "character": "辵",
+      "name": "walk",
+      "name_id": "berjalan",
+      "radical_number": 162,
+      "stroke_count": 3,
+      "position": "bottom-left"
+    },
+    "components": [
+      {
+        "character": "反",
+        "role": "phonetic",
+        "reading_hint": "ハン/ヘン",
+        "position": "right"
+      },
+      {
+        "character": "辶",
+        "role": "semantic",
+        "meaning": "walk / movement back",
+        "position": "bottom-left"
+      }
+    ],
+    "example_words": [
+      "返す",
+      "返信"
+    ]
+  },
+  {
+    "kanji": "答",
+    "level": "N4",
+    "meaning": "answer / reply",
+    "meaning_id": "jawaban / membalas",
+    "on_yomi": "トウ",
+    "kun_yomi": "こた.える、こた.え",
+    "mnemonic_scene": "bamboo shoots growing as answers to questions",
+    "radical": {
+      "character": "竹",
+      "name": "bamboo",
+      "name_id": "bambu",
+      "radical_number": 118,
+      "stroke_count": 6,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "⺮",
+        "role": "semantic",
+        "meaning": "bamboo / writing material",
+        "position": "top"
+      },
+      {
+        "character": "合",
+        "role": "phonetic",
+        "reading_hint": "ゴウ/トウ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "答える",
+      "回答"
+    ]
+  },
+  {
+    "kanji": "送",
+    "level": "N4",
+    "meaning": "send / escort / deliver",
+    "meaning_id": "mengirim / mengawal / mengantarkan",
+    "on_yomi": "ソウ",
+    "kun_yomi": "おく.る",
+    "mnemonic_scene": "a person walking while carrying a package to send",
+    "radical": {
+      "character": "辵",
+      "name": "walk",
+      "name_id": "berjalan",
+      "radical_number": 162,
+      "stroke_count": 3,
+      "position": "bottom-left"
+    },
+    "components": [
+      {
+        "character": "关",
+        "role": "phonetic",
+        "reading_hint": "カン/ソウ",
+        "position": "right"
+      },
+      {
+        "character": "辶",
+        "role": "semantic",
+        "meaning": "walk / deliver / movement",
+        "position": "bottom-left"
+      }
+    ],
+    "example_words": [
+      "送る",
+      "放送"
+    ]
+  },
+  {
+    "kanji": "切",
+    "level": "N4",
+    "meaning": "cut / cutoff / sharp",
+    "meaning_id": "memotong / terputus / tajam",
+    "on_yomi": "セツ、サイ",
+    "kun_yomi": "き.る",
+    "mnemonic_scene": "a knife with seven strokes cutting through material",
+    "radical": {
+      "character": "刀",
+      "name": "sword",
+      "name_id": "pedang",
+      "radical_number": 18,
+      "stroke_count": 2,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "七",
+        "role": "phonetic",
+        "reading_hint": "シチ/セツ",
+        "position": "left"
+      },
+      {
+        "character": "刂",
+        "role": "semantic",
+        "meaning": "knife / cutting action",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "切る",
+      "大切"
+    ]
+  },
+  {
+    "kanji": "転",
+    "level": "N4",
+    "meaning": "revolve / turn / change",
+    "meaning_id": "berputar / berbalik / berubah",
+    "on_yomi": "テン",
+    "kun_yomi": "ころ.がる、ころ.げる",
+    "mnemonic_scene": "a car wheel turning and rolling forward",
+    "radical": {
+      "character": "車",
+      "name": "vehicle",
+      "name_id": "kendaraan",
+      "radical_number": 159,
+      "stroke_count": 7,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "車",
+        "role": "semantic",
+        "meaning": "vehicle / wheel",
+        "position": "left"
+      },
+      {
+        "character": "専",
+        "role": "phonetic",
+        "reading_hint": "セン/テン",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "転ぶ",
+      "回転"
+    ]
+  },
+  {
+    "kanji": "研",
+    "level": "N4",
+    "meaning": "polish / study / sharpen",
+    "meaning_id": "memoles / belajar / menajamkan",
+    "on_yomi": "ケン",
+    "kun_yomi": "と.ぐ",
+    "mnemonic_scene": "a stone being polished to a sharp edge through study",
+    "radical": {
+      "character": "石",
+      "name": "stone",
+      "name_id": "batu",
+      "radical_number": 112,
+      "stroke_count": 5,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "石",
+        "role": "semantic",
+        "meaning": "stone / grindstone",
+        "position": "left"
+      },
+      {
+        "character": "开",
+        "role": "phonetic",
+        "reading_hint": "カイ/ケン",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "研究",
+      "研修"
+    ]
+  },
+  {
+    "kanji": "究",
+    "level": "N4",
+    "meaning": "research / study / investigate",
+    "meaning_id": "penelitian / studi / menyelidiki",
+    "on_yomi": "キュウ",
+    "kun_yomi": "kiwa.meru",
+    "mnemonic_scene": "a cave where deep research and investigation happens",
+    "radical": {
+      "character": "穴",
+      "name": "hole",
+      "name_id": "lubang",
+      "radical_number": 116,
+      "stroke_count": 5,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "穴",
+        "role": "semantic",
+        "meaning": "cave / deep place for study",
+        "position": "top"
+      },
+      {
+        "character": "九",
+        "role": "phonetic",
+        "reading_hint": "キュウ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "研究",
+      "究明"
+    ]
+  },
+  {
+    "kanji": "楽",
+    "level": "N4",
+    "meaning": "music / comfort / easy",
+    "meaning_id": "musik / kenyamanan / mudah",
+    "on_yomi": "ガク、ラク",
+    "kun_yomi": "たの.しい、たの.しむ",
+    "mnemonic_scene": "white wood instruments creating joyful music",
+    "radical": {
+      "character": "木",
+      "name": "tree",
+      "name_id": "pohon",
+      "radical_number": 75,
+      "stroke_count": 4,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "白",
+        "role": "phonetic",
+        "reading_hint": "ハク/ガク",
+        "position": "top"
+      },
+      {
+        "character": "木",
+        "role": "semantic",
+        "meaning": "wood / musical instrument material",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "音楽",
+      "楽しい"
+    ]
+  },
+  {
+    "kanji": "起",
+    "level": "N4",
+    "meaning": "wake up / get up / arise",
+    "meaning_id": "bangun / berdiri / muncul",
+    "on_yomi": "キ",
+    "kun_yomi": "お.きる、お.こす",
+    "mnemonic_scene": "a person getting up from the ground, rising",
+    "radical": {
+      "character": "走",
+      "name": "run",
+      "name_id": "lari",
+      "radical_number": 156,
+      "stroke_count": 7,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "走",
+        "role": "semantic",
+        "meaning": "run / movement upward",
+        "position": "left"
+      },
+      {
+        "character": "己",
+        "role": "phonetic",
+        "reading_hint": "キ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "起きる",
+      "出発"
+    ]
+  },
+  {
+    "kanji": "着",
+    "level": "N4",
+    "meaning": "arrive / wear / attach",
+    "meaning_id": "tiba / memakai / menempel",
+    "on_yomi": "チャク",
+    "kun_yomi": "き.る、つ.く",
+    "mnemonic_scene": "a sheep wearing clothes, arriving at a destination",
+    "radical": {
+      "character": "羊",
+      "name": "sheep",
+      "name_id": "domba",
+      "radical_number": 123,
+      "stroke_count": 6,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "羊",
+        "role": "phonetic",
+        "reading_hint": "ヨウ/チャク",
+        "position": "top"
+      },
+      {
+        "character": "目",
+        "role": "semantic",
+        "meaning": "eye / notice arrival",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "着く",
+      "着物"
+    ]
+  },
+  {
+    "kanji": "病",
+    "level": "N4",
+    "meaning": "sick / ill / disease",
+    "meaning_id": "sakit / sakit / penyakit",
+    "on_yomi": "ビョウ、ヘイ",
+    "kun_yomi": "や.む、やまい",
+    "mnemonic_scene": "a person lying in bed, covered with sickness",
+    "radical": {
+      "character": "疒",
+      "name": "sickness",
+      "name_id": "penyakit",
+      "radical_number": 104,
+      "stroke_count": 5,
+      "position": "top-left"
+    },
+    "components": [
+      {
+        "character": "疒",
+        "role": "semantic",
+        "meaning": "sickness / illness radical",
+        "position": "top-left"
+      },
+      {
+        "character": "丙",
+        "role": "phonetic",
+        "reading_hint": "ヘイ/ビョウ",
+        "position": "inside"
+      }
+    ],
+    "example_words": [
+      "病気",
+      "病院"
+    ]
+  },
+  {
+    "kanji": "質",
+    "level": "N4",
+    "meaning": "quality / substance / nature",
+    "meaning_id": "kualitas / substansi / sifat",
+    "on_yomi": "シツ、シチ",
+    "kun_yomi": "",
+    "mnemonic_scene": "two axes weighing the quality of goods",
+    "radical": {
+      "character": "貝",
+      "name": "shell",
+      "name_id": "kerang",
+      "radical_number": 154,
+      "stroke_count": 7,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "斤",
+        "role": "semantic",
+        "meaning": "axe / weigh / measure",
+        "position": "top-left"
+      },
+      {
+        "character": "貝",
+        "role": "semantic",
+        "meaning": "shell / valuable goods",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "品質",
+      "質問"
+    ]
+  },
+  {
+    "kanji": "働",
+    "level": "N4",
+    "meaning": "work / labor",
+    "meaning_id": "bekerja / tenaga kerja",
+    "on_yomi": "ドウ",
+    "kun_yomi": "はたら.く",
+    "mnemonic_scene": "a person using their strength to work",
+    "radical": {
+      "character": "人",
+      "name": "person",
+      "name_id": "orang",
+      "radical_number": 9,
+      "stroke_count": 2,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "亻",
+        "role": "semantic",
+        "meaning": "person / human worker",
+        "position": "left"
+      },
+      {
+        "character": "動",
+        "role": "phonetic",
+        "reading_hint": "ドウ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "働く",
+      "労働"
+    ]
+  },
+  {
+    "kanji": "加",
+    "level": "N4",
+    "meaning": "add / increase / join",
+    "meaning_id": "menambah / meningkatkan / bergabung",
+    "on_yomi": "カ",
+    "kun_yomi": "くわ.える、くわ.わる",
+    "mnemonic_scene": "a mouth adding words to a powerful force",
+    "radical": {
+      "character": "力",
+      "name": "power",
+      "name_id": "kekuatan",
+      "radical_number": 19,
+      "stroke_count": 2,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "口",
+        "role": "semantic",
+        "meaning": "mouth / add words",
+        "position": "left"
+      },
+      {
+        "character": "力",
+        "role": "semantic",
+        "meaning": "power / add strength",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "加える",
+      "追加"
+    ]
+  },
+  {
+    "kanji": "減",
+    "level": "N4",
+    "meaning": "decrease / reduce / subtract",
+    "meaning_id": "mengurangi / menurunkan / mengurangi",
+    "on_yomi": "ゲン",
+    "kun_yomi": "へ.る、へ.らす",
+    "mnemonic_scene": "water level decreasing in a container",
+    "radical": {
+      "character": "水",
+      "name": "water",
+      "name_id": "air",
+      "radical_number": 85,
+      "stroke_count": 4,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "氵",
+        "role": "semantic",
+        "meaning": "water / liquid decreasing",
+        "position": "left"
+      },
+      {
+        "character": "咸",
+        "role": "phonetic",
+        "reading_hint": "カン/ゲン",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "減る",
+      "削減"
+    ]
+  },
+  {
+    "kanji": "増",
+    "level": "N4",
+    "meaning": "increase / add / grow",
+    "meaning_id": "meningkat / menambah / tumbuh",
+    "on_yomi": "ゾウ",
+    "kun_yomi": "ま.す、ふ.える",
+    "mnemonic_scene": "earth piling up higher and higher",
+    "radical": {
+      "character": "土",
+      "name": "earth",
+      "name_id": "tanah",
+      "radical_number": 32,
+      "stroke_count": 3,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "土",
+        "role": "semantic",
+        "meaning": "earth / accumulate",
+        "position": "left"
+      },
+      {
+        "character": "曽",
+        "role": "phonetic",
+        "reading_hint": "ソウ/ゾウ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "増える",
+      "増加"
+    ]
+  },
+  {
+    "kanji": "長",
+    "level": "N4",
+    "meaning": "long / leader / chief",
+    "meaning_id": "panjang / pemimpin / kepala",
+    "on_yomi": "チョウ",
+    "kun_yomi": "なが.い",
+    "mnemonic_scene": "a long flowing hair of an elder leader",
+    "radical": {
+      "character": "長",
+      "name": "long",
+      "name_id": "panjang",
+      "radical_number": 168,
+      "stroke_count": 8,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "長",
+        "role": "both",
+        "meaning": "long / elder / leader",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "長い",
+      "社長"
+    ]
+  },
+  {
+    "kanji": "短",
+    "level": "N4",
+    "meaning": "short / brief",
+    "meaning_id": "pendek / singkat",
+    "on_yomi": "タン",
+    "kun_yomi": "みじか.い",
+    "mnemonic_scene": "an arrow that is short in length",
+    "radical": {
+      "character": "矢",
+      "name": "arrow",
+      "name_id": "panah",
+      "radical_number": 111,
+      "stroke_count": 5,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "矢",
+        "role": "semantic",
+        "meaning": "arrow / measure length",
+        "position": "left"
+      },
+      {
+        "character": "豆",
+        "role": "phonetic",
+        "reading_hint": "トウ/タン",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "短い",
+      "短時間"
+    ]
+  },
+  {
+    "kanji": "高",
+    "level": "N4",
+    "meaning": "high / tall / expensive",
+    "meaning_id": "tinggi / mahal",
+    "on_yomi": "コウ",
+    "kun_yomi": "たか.い、たか",
+    "mnemonic_scene": "a tall tower with a mouth at the top shouting",
+    "radical": {
+      "character": "高",
+      "name": "tall",
+      "name_id": "tinggi",
+      "radical_number": 189,
+      "stroke_count": 10,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "高",
+        "role": "both",
+        "meaning": "tall / high / expensive",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "高い",
+      "高校"
+    ]
+  },
+  {
+    "kanji": "低",
+    "level": "N4",
+    "meaning": "low / short / humble",
+    "meaning_id": "rendah / pendek / rendah hati",
+    "on_yomi": "テイ",
+    "kun_yomi": "ひく.い",
+    "mnemonic_scene": "a person bowing their head low in respect",
+    "radical": {
+      "character": "人",
+      "name": "person",
+      "name_id": "orang",
+      "radical_number": 9,
+      "stroke_count": 2,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "亻",
+        "role": "semantic",
+        "meaning": "person / posture",
+        "position": "left"
+      },
+      {
+        "character": "氐",
+        "role": "phonetic",
+        "reading_hint": "テイ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "低い",
+      "最低"
+    ]
+  },
+  {
+    "kanji": "古",
+    "level": "N4",
+    "meaning": "old / ancient",
+    "meaning_id": "tua / kuno",
+    "on_yomi": "コ",
+    "kun_yomi": "ふる.い",
+    "mnemonic_scene": "ten mouths telling ancient stories from the past",
+    "radical": {
+      "character": "口",
+      "name": "mouth",
+      "name_id": "mulut",
+      "radical_number": 30,
+      "stroke_count": 3,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "十",
+        "role": "semantic",
+        "meaning": "ten / many",
+        "position": "top"
+      },
+      {
+        "character": "口",
+        "role": "semantic",
+        "meaning": "mouth / old stories told",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "古い",
+      "古代"
+    ]
+  },
+  {
+    "kanji": "早",
+    "level": "N4",
+    "meaning": "early / fast",
+    "meaning_id": "awal / cepat",
+    "on_yomi": "ソウ、サッ",
+    "kun_yomi": "はや.い、はや",
+    "mnemonic_scene": "the sun rising early over ten fields",
+    "radical": {
+      "character": "日",
+      "name": "sun",
+      "name_id": "matahari",
+      "radical_number": 72,
+      "stroke_count": 4,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "日",
+        "role": "semantic",
+        "meaning": "sun / early morning",
+        "position": "top"
+      },
+      {
+        "character": "十",
+        "role": "phonetic",
+        "reading_hint": "ジュウ/ソウ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "早い",
+      "早朝"
+    ]
+  },
+  {
+    "kanji": "遅",
+    "level": "N4",
+    "meaning": "late / slow",
+    "meaning_id": "terlambat / lambat",
+    "on_yomi": "チ",
+    "kun_yomi": "おそ.い",
+    "mnemonic_scene": "a person walking slowly with a heavy load",
+    "radical": {
+      "character": "辵",
+      "name": "walk",
+      "name_id": "berjalan",
+      "radical_number": 162,
+      "stroke_count": 3,
+      "position": "bottom-left"
+    },
+    "components": [
+      {
+        "character": "犀",
+        "role": "phonetic",
+        "reading_hint": "サイ/チ",
+        "position": "right"
+      },
+      {
+        "character": "辶",
+        "role": "semantic",
+        "meaning": "walk / slow movement",
+        "position": "bottom-left"
+      }
+    ],
+    "example_words": [
+      "遅い",
+      "遅刻"
+    ]
+  },
+  {
+    "kanji": "速",
+    "level": "N4",
+    "meaning": "fast / quick / speed",
+    "meaning_id": "cepat / kecepatan",
+    "on_yomi": "ソク",
+    "kun_yomi": "はや.い、はや",
+    "mnemonic_scene": "a person running swiftly on a path",
+    "radical": {
+      "character": "辵",
+      "name": "walk",
+      "name_id": "berjalan",
+      "radical_number": 162,
+      "stroke_count": 3,
+      "position": "bottom-left"
+    },
+    "components": [
+      {
+        "character": "束",
+        "role": "phonetic",
+        "reading_hint": "ソク",
+        "position": "right"
+      },
+      {
+        "character": "辶",
+        "role": "semantic",
+        "meaning": "walk / swift movement",
+        "position": "bottom-left"
+      }
+    ],
+    "example_words": [
+      "速い",
+      "速度"
+    ]
+  },
+  {
+    "kanji": "進",
+    "level": "N4",
+    "meaning": "advance / proceed / progress",
+    "meaning_id": "maju / melanjutkan / kemajuan",
+    "on_yomi": "シン",
+    "kun_yomi": "すす.む、すす.める",
+    "mnemonic_scene": "a bird flying forward on a path",
+    "radical": {
+      "character": "辵",
+      "name": "walk",
+      "name_id": "berjalan",
+      "radical_number": 162,
+      "stroke_count": 3,
+      "position": "bottom-left"
+    },
+    "components": [
+      {
+        "character": "隹",
+        "role": "semantic",
+        "meaning": "bird / move forward",
+        "position": "right"
+      },
+      {
+        "character": "辶",
+        "role": "semantic",
+        "meaning": "walk / advance",
+        "position": "bottom-left"
+      }
+    ],
+    "example_words": [
+      "進む",
+      "進行"
+    ]
+  },
+  {
+    "kanji": "待",
+    "level": "N4",
+    "meaning": "wait / expect",
+    "meaning_id": "menunggu / mengharapkan",
+    "on_yomi": "タイ",
+    "kun_yomi": "ま.つ",
+    "mnemonic_scene": "a person standing by a temple, waiting",
+    "radical": {
+      "character": "人",
+      "name": "person",
+      "name_id": "orang",
+      "radical_number": 9,
+      "stroke_count": 2,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "亻",
+        "role": "semantic",
+        "meaning": "person / waiting",
+        "position": "left"
+      },
+      {
+        "character": "寺",
+        "role": "phonetic",
+        "reading_hint": "ジ/タイ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "待つ",
+      "期待"
+    ]
+  },
+  {
+    "kanji": "歩",
+    "level": "N4",
+    "meaning": "walk / step",
+    "meaning_id": "berjalan / langkah",
+    "on_yomi": "ホ、ブ",
+    "kun_yomi": "ある.く、あゆ.む",
+    "mnemonic_scene": "two feet taking steps forward on a path",
+    "radical": {
+      "character": "止",
+      "name": "stop",
+      "name_id": "berhenti",
+      "radical_number": 77,
+      "stroke_count": 4,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "止",
+        "role": "semantic",
+        "meaning": "foot / step",
+        "position": "bottom"
+      },
+      {
+        "character": "少",
+        "role": "phonetic",
+        "reading_hint": "ショウ/ホ",
+        "position": "top"
+      }
+    ],
+    "example_words": [
+      "歩く",
+      "歩道"
+    ]
+  },
+  {
+    "kanji": "走",
+    "level": "N4",
+    "meaning": "run",
+    "meaning_id": "berlari",
+    "on_yomi": "ソウ",
+    "kun_yomi": "はし.る",
+    "mnemonic_scene": "a person running with legs in motion",
+    "radical": {
+      "character": "走",
+      "name": "run",
+      "name_id": "lari",
+      "radical_number": 156,
+      "stroke_count": 7,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "走",
+        "role": "both",
+        "meaning": "run / dash / sprint",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "走る",
+      "走行"
+    ]
+  },
+  {
+    "kanji": "飛",
+    "level": "N4",
+    "meaning": "fly / jump",
+    "meaning_id": "terbang / melompat",
+    "on_yomi": "ヒ",
+    "kun_yomi": "と.ぶ、と.ばす",
+    "mnemonic_scene": "a bird spreading wings to fly high",
+    "radical": {
+      "character": "飛",
+      "name": "fly",
+      "name_id": "terbang",
+      "radical_number": 183,
+      "stroke_count": 9,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "飛",
+        "role": "both",
+        "meaning": "fly / soar / leap",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "飛ぶ",
+      "飛行"
+    ]
+  },
+  {
+    "kanji": "泳",
+    "level": "N4",
+    "meaning": "swim",
+    "meaning_id": "berenang",
+    "on_yomi": "エイ",
+    "kun_yomi": "およ.ぐ",
+    "mnemonic_scene": "water with permanent flowing motion for swimming",
+    "radical": {
+      "character": "水",
+      "name": "water",
+      "name_id": "air",
+      "radical_number": 85,
+      "stroke_count": 4,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "氵",
+        "role": "semantic",
+        "meaning": "water / swimming medium",
+        "position": "left"
+      },
+      {
+        "character": "永",
+        "role": "phonetic",
+        "reading_hint": "エイ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "泳ぐ",
+      "水泳"
+    ]
+  },
+  {
+    "kanji": "約",
+    "level": "N4",
+    "meaning": "promise / approximately",
+    "meaning_id": "janji / kira-kira",
+    "on_yomi": "ヤク",
+    "kun_yomi": "",
+    "mnemonic_scene": "silk threads tied in a promise knot",
+    "radical": {
+      "character": "糸",
+      "name": "silk",
+      "name_id": "sutra",
+      "radical_number": 120,
+      "stroke_count": 6,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "糸",
+        "role": "semantic",
+        "meaning": "silk / tie a promise",
+        "position": "left"
+      },
+      {
+        "character": "勺",
+        "role": "phonetic",
+        "reading_hint": "シャク/ヤク",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "約束",
+      "約"
+    ]
+  },
+  {
+    "kanji": "定",
+    "level": "N4",
+    "meaning": "decide / fixed / certain",
+    "meaning_id": "menentukan / tetap / pasti",
+    "on_yomi": "テイ、ジョウ",
+    "kun_yomi": "さだ.める、さだ.まる",
+    "mnemonic_scene": "a roof with a correct decision underneath",
+    "radical": {
+      "character": "宀",
+      "name": "roof",
+      "name_id": "atap",
+      "radical_number": 40,
+      "stroke_count": 3,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "宀",
+        "role": "semantic",
+        "meaning": "roof / shelter for stability",
+        "position": "top"
+      },
+      {
+        "character": "正",
+        "role": "phonetic",
+        "reading_hint": "セイ/テイ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "定める",
+      "決定"
+    ]
+  },
+  {
+    "kanji": "決",
+    "level": "N4",
+    "meaning": "decide / determine / resolve",
+    "meaning_id": "memutuskan / menentukan / menyelesaikan",
+    "on_yomi": "ケツ",
+    "kun_yomi": "き.める、き.まる",
+    "mnemonic_scene": "water flowing toward a decisive point",
+    "radical": {
+      "character": "水",
+      "name": "water",
+      "name_id": "air",
+      "radical_number": 85,
+      "stroke_count": 4,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "氵",
+        "role": "semantic",
+        "meaning": "water / flow toward decision",
+        "position": "left"
+      },
+      {
+        "character": "夬",
+        "role": "phonetic",
+        "reading_hint": "カイ/ケツ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "決める",
+      "決定"
+    ]
+  },
+  {
+    "kanji": "選",
+    "level": "N4",
+    "meaning": "choose / select / elect",
+    "meaning_id": "memilih / menyeleksi / memilih",
+    "on_yomi": "セン",
+    "kun_yomi": "えら.ぶ",
+    "mnemonic_scene": "walking through a marketplace to select the best",
+    "radical": {
+      "character": "辵",
+      "name": "walk",
+      "name_id": "berjalan",
+      "radical_number": 162,
+      "stroke_count": 3,
+      "position": "bottom-left"
+    },
+    "components": [
+      {
+        "character": "巽",
+        "role": "phonetic",
+        "reading_hint": "ソン/セン",
+        "position": "right"
+      },
+      {
+        "character": "辶",
+        "role": "semantic",
+        "meaning": "walk / go choose",
+        "position": "bottom-left"
+      }
+    ],
+    "example_words": [
+      "選ぶ",
+      "選択"
+    ]
+  },
+  {
+    "kanji": "便",
+    "level": "N4",
+    "meaning": "convenience / mail / when",
+    "meaning_id": "kenyamanan / surat / ketika",
+    "on_yomi": "ベン、ビン",
+    "kun_yomi": "たよ.り",
+    "mnemonic_scene": "a person delivering mail conveniently",
+    "radical": {
+      "character": "人",
+      "name": "person",
+      "name_id": "orang",
+      "radical_number": 9,
+      "stroke_count": 2,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "亻",
+        "role": "semantic",
+        "meaning": "person / human service",
+        "position": "left"
+      },
+      {
+        "character": "更",
+        "role": "phonetic",
+        "reading_hint": "コウ/ベン",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "便利",
+      "郵便"
+    ]
+  },
+  {
+    "kanji": "悪",
+    "level": "N4",
+    "meaning": "bad / evil / wrong",
+    "meaning_id": "buruk / jahat / salah",
+    "on_yomi": "アク、オ",
+    "kun_yomi": "waru.i、asa.ru",
+    "mnemonic_scene": "a heart under a roof with subordinates doing bad things",
+    "radical": {
+      "character": "心",
+      "name": "heart",
+      "name_id": "hati",
+      "radical_number": 61,
+      "stroke_count": 4,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "亜",
+        "role": "phonetic",
+        "reading_hint": "ア/アク",
+        "position": "top"
+      },
+      {
+        "character": "心",
+        "role": "semantic",
+        "meaning": "heart / evil intention",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "悪い",
+      "悪意"
+    ]
+  },
+  {
+    "kanji": "愛",
+    "level": "N4",
+    "meaning": "love / affection",
+    "meaning_id": "cinta / kasih sayang",
+    "on_yomi": "アイ",
+    "kun_yomi": "",
+    "mnemonic_scene": "a heart receiving a claw of affection from above",
+    "radical": {
+      "character": "心",
+      "name": "heart",
+      "name_id": "hati",
+      "radical_number": 61,
+      "stroke_count": 4,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "爫",
+        "role": "semantic",
+        "meaning": "claw / gentle touch",
+        "position": "top"
+      },
+      {
+        "character": "冖",
+        "role": "semantic",
+        "meaning": "cover / protect",
+        "position": "middle"
+      },
+      {
+        "character": "友",
+        "role": "phonetic",
+        "reading_hint": "ユウ/アイ",
+        "position": "inside"
+      },
+      {
+        "character": "心",
+        "role": "semantic",
+        "meaning": "heart / emotion",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "愛情",
+      "恋愛"
+    ]
+  },
+  {
+    "kanji": "案",
+    "level": "N4",
+    "meaning": "plan / proposal / idea",
+    "meaning_id": "rencana / usulan / ide",
+    "on_yomi": "アン",
+    "kun_yomi": "",
+    "mnemonic_scene": "a wooden table with a proposal document on top",
+    "radical": {
+      "character": "木",
+      "name": "tree",
+      "name_id": "pohon",
+      "radical_number": 75,
+      "stroke_count": 4,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "安",
+        "role": "phonetic",
+        "reading_hint": "アン",
+        "position": "top"
+      },
+      {
+        "character": "木",
+        "role": "semantic",
+        "meaning": "wood / desk for writing",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "提案",
+      "案内"
+    ]
+  },
+  {
+    "kanji": "位",
+    "level": "N4",
+    "meaning": "rank / position / throne",
+    "meaning_id": "peringkat / posisi / takhta",
+    "on_yomi": "イ",
+    "kun_yomi": "kurai",
+    "mnemonic_scene": "a person standing at a specific rank",
+    "radical": {
+      "character": "人",
+      "name": "person",
+      "name_id": "orang",
+      "radical_number": 9,
+      "stroke_count": 2,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "亻",
+        "role": "semantic",
+        "meaning": "person / human position",
+        "position": "left"
+      },
+      {
+        "character": "立",
+        "role": "phonetic",
+        "reading_hint": "リツ/イ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "位置",
+      "順位"
+    ]
+  },
+  {
+    "kanji": "囲",
+    "level": "N4",
+    "meaning": "surround / encircle / fence",
+    "meaning_id": "mengelilingi / memagari / mengepung",
+    "on_yomi": "イ",
+    "kun_yomi": "kako.mu、kako.u",
+    "mnemonic_scene": "a well surrounded by a protective wall",
+    "radical": {
+      "character": "囗",
+      "name": "enclosure",
+      "name_id": "lingkaran",
+      "radical_number": 31,
+      "stroke_count": 3,
+      "position": "enclosure"
+    },
+    "components": [
+      {
+        "character": "囗",
+        "role": "semantic",
+        "meaning": "enclosure / surround",
+        "position": "enclosure"
+      },
+      {
+        "character": "井",
+        "role": "phonetic",
+        "reading_hint": "セイ/イ",
+        "position": "inside"
+      }
+    ],
+    "example_words": [
+      "囲む",
+      "範囲"
+    ]
+  },
+  {
+    "kanji": "胃",
+    "level": "N4",
+    "meaning": "stomach / maw",
+    "meaning_id": "perut / lambung",
+    "on_yomi": "イ",
+    "kun_yomi": "",
+    "mnemonic_scene": "a rice field inside the body representing stomach",
+    "radical": {
+      "character": "肉",
+      "name": "meat",
+      "name_id": "daging",
+      "radical_number": 130,
+      "stroke_count": 4,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "田",
+        "role": "phonetic",
+        "reading_hint": "デン/イ",
+        "position": "top"
+      },
+      {
+        "character": "月",
+        "role": "semantic",
+        "meaning": "flesh / body organ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "胃",
+      "胃腸"
+    ]
+  },
+  {
+    "kanji": "印",
+    "level": "N4",
+    "meaning": "stamp / seal / mark",
+    "meaning_id": "stempel / segel / tanda",
+    "on_yomi": "イン",
+    "kun_yomi": "shirushi",
+    "mnemonic_scene": "a hand pressing a seal mark",
+    "radical": {
+      "character": "卩",
+      "name": "seal",
+      "name_id": "segel",
+      "radical_number": 26,
+      "stroke_count": 2,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "ク",
+        "role": "phonetic",
+        "reading_hint": "キョ/イン",
+        "position": "left"
+      },
+      {
+        "character": "卩",
+        "role": "semantic",
+        "meaning": "seal / official mark",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "印",
+      "目印"
+    ]
+  },
+  {
+    "kanji": "英",
+    "level": "N4",
+    "meaning": "England / English / excellent",
+    "meaning_id": "Inggris / bahasa Inggris / hebat",
+    "on_yomi": "エイ",
+    "kun_yomi": "",
+    "mnemonic_scene": "flowers blooming excellently on grass",
+    "radical": {
+      "character": "艸",
+      "name": "grass",
+      "name_id": "rumput",
+      "radical_number": 140,
+      "stroke_count": 3,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "艹",
+        "role": "semantic",
+        "meaning": "grass / flourishing",
+        "position": "top"
+      },
+      {
+        "character": "央",
+        "role": "phonetic",
+        "reading_hint": "オウ/エイ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "英語",
+      "英国"
+    ]
+  },
+  {
+    "kanji": "栄",
+    "level": "N4",
+    "meaning": "flourish / prosperity / glory",
+    "meaning_id": "makmur / sejahtera / kejayaan",
+    "on_yomi": "エイ",
+    "kun_yomi": "saka.eru、ha.e",
+    "mnemonic_scene": "fire burning brightly on wood, symbolizing prosperity",
+    "radical": {
+      "character": "木",
+      "name": "tree",
+      "name_id": "pohon",
+      "radical_number": 75,
+      "stroke_count": 4,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "火",
+        "role": "semantic",
+        "meaning": "fire / bright glory",
+        "position": "top"
+      },
+      {
+        "character": "木",
+        "role": "semantic",
+        "meaning": "wood / foundation for growth",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "栄える",
+      "繁栄"
+    ]
+  },
+  {
+    "kanji": "塩",
+    "level": "N4",
+    "meaning": "salt",
+    "meaning_id": "garam",
+    "on_yomi": "エン",
+    "kun_yomi": "shio",
+    "mnemonic_scene": "earth and a vessel for storing salt",
+    "radical": {
+      "character": "土",
+      "name": "earth",
+      "name_id": "tanah",
+      "radical_number": 32,
+      "stroke_count": 3,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "土",
+        "role": "semantic",
+        "meaning": "earth / salt from ground",
+        "position": "left"
+      },
+      {
+        "character": "監",
+        "role": "phonetic",
+        "reading_hint": "カン/エン",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "塩",
+      "食塩"
+    ]
+  },
+  {
+    "kanji": "億",
+    "level": "N4",
+    "meaning": "hundred million",
+    "meaning_id": "seratus juta",
+    "on_yomi": "オク",
+    "kun_yomi": "",
+    "mnemonic_scene": "a person counting a hundred million shells",
+    "radical": {
+      "character": "人",
+      "name": "person",
+      "name_id": "orang",
+      "radical_number": 9,
+      "stroke_count": 2,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "亻",
+        "role": "semantic",
+        "meaning": "person / counter",
+        "position": "left"
+      },
+      {
+        "character": "意",
+        "role": "phonetic",
+        "reading_hint": "イ/オク",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "億",
+      "一億"
+    ]
+  },
+  {
+    "kanji": "果",
+    "level": "N4",
+    "meaning": "fruit / result / carry out",
+    "meaning_id": "buah / hasil / melaksanakan",
+    "on_yomi": "カ",
+    "kun_yomi": "ha.tasu、ha.te、ku.da",
+    "mnemonic_scene": "a tree bearing fruit as the result of growth",
+    "radical": {
+      "character": "木",
+      "name": "tree",
+      "name_id": "pohon",
+      "radical_number": 75,
+      "stroke_count": 4,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "田",
+        "role": "phonetic",
+        "reading_hint": "デン/カ",
+        "position": "top"
+      },
+      {
+        "character": "木",
+        "role": "semantic",
+        "meaning": "tree / fruit bearer",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "果物",
+      "結果"
+    ]
+  },
+  {
+    "kanji": "貨",
+    "level": "N4",
+    "meaning": "freight / goods / cargo",
+    "meaning_id": "barang / kargo / muatan",
+    "on_yomi": "カ",
+    "kun_yomi": "",
+    "mnemonic_scene": "a person transforming shells into trade goods",
+    "radical": {
+      "character": "貝",
+      "name": "shell",
+      "name_id": "kerang",
+      "radical_number": 154,
+      "stroke_count": 7,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "化",
+        "role": "phonetic",
+        "reading_hint": "カ",
+        "position": "top"
+      },
+      {
+        "character": "貝",
+        "role": "semantic",
+        "meaning": "shell / valuable goods",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "貨物",
+      "通貨"
+    ]
+  },
+  {
+    "kanji": "課",
+    "level": "N4",
+    "meaning": "section / lesson / tax",
+    "meaning_id": "bagian / pelajaran / pajak",
+    "on_yomi": "カ",
+    "kun_yomi": "",
+    "mnemonic_scene": "words dividing a section of work",
+    "radical": {
+      "character": "言",
+      "name": "say",
+      "name_id": "berkata",
+      "radical_number": 149,
+      "stroke_count": 7,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "訁",
+        "role": "semantic",
+        "meaning": "words / spoken division",
+        "position": "left"
+      },
+      {
+        "character": "果",
+        "role": "phonetic",
+        "reading_hint": "カ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "課",
+      "課題"
+    ]
+  },
+  {
+    "kanji": "芽",
+    "level": "N4",
+    "meaning": "bud / sprout / shoot",
+    "meaning_id": "tunas / kecambah / pucuk",
+    "on_yomi": "ガ",
+    "kun_yomi": "me",
+    "mnemonic_scene": "grass sprouting with sharp teeth-like shoots",
+    "radical": {
+      "character": "艸",
+      "name": "grass",
+      "name_id": "rumput",
+      "radical_number": 140,
+      "stroke_count": 3,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "艹",
+        "role": "semantic",
+        "meaning": "grass / plant growth",
+        "position": "top"
+      },
+      {
+        "character": "牙",
+        "role": "phonetic",
+        "reading_hint": "ガ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "芽",
+      "発芽"
+    ]
+  },
+  {
+    "kanji": "改",
+    "level": "N4",
+    "meaning": "reform / change / modify",
+    "meaning_id": "reformasi / mengubah / memodifikasi",
+    "on_yomi": "カイ",
+    "kun_yomi": "aratame.ru、aratam.aru",
+    "mnemonic_scene": "a hand holding a whip to modify behavior",
+    "radical": {
+      "character": "攴",
+      "name": "rap",
+      "name_id": "ketukan",
+      "radical_number": 66,
+      "stroke_count": 4,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "己",
+        "role": "phonetic",
+        "reading_hint": "キ/カイ",
+        "position": "left"
+      },
+      {
+        "character": "攵",
+        "role": "semantic",
+        "meaning": "strike / reform action",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "改める",
+      "改善"
+    ]
+  },
+  {
+    "kanji": "械",
+    "level": "N4",
+    "meaning": "contraption / machine / instrument",
+    "meaning_id": "mesin / alat / instrumen",
+    "on_yomi": "カイ",
+    "kun_yomi": "",
+    "mnemonic_scene": "wooden parts assembled into a mechanical device",
+    "radical": {
+      "character": "木",
+      "name": "tree",
+      "name_id": "pohon",
+      "radical_number": 75,
+      "stroke_count": 4,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "木",
+        "role": "semantic",
+        "meaning": "wood / mechanical parts",
+        "position": "left"
+      },
+      {
+        "character": "戒",
+        "role": "phonetic",
+        "reading_hint": "カイ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "機械",
+      "器械"
+    ]
+  },
+  {
+    "kanji": "害",
+    "level": "N4",
+    "meaning": "harm / injury / damage",
+    "meaning_id": "bahaya / cedera / kerusakan",
+    "on_yomi": "ガイ",
+    "kun_yomi": "",
+    "mnemonic_scene": "a roof with a mouth causing harm inside",
+    "radical": {
+      "character": "宀",
+      "name": "roof",
+      "name_id": "atap",
+      "radical_number": 40,
+      "stroke_count": 3,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "宀",
+        "role": "semantic",
+        "meaning": "roof / shelter turned harmful",
+        "position": "top"
+      },
+      {
+        "character": "丰",
+        "role": "phonetic",
+        "reading_hint": "ホウ/ガイ",
+        "position": "middle"
+      },
+      {
+        "character": "口",
+        "role": "semantic",
+        "meaning": "mouth / source of harm",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "害",
+      "被害"
+    ]
+  },
+  {
+    "kanji": "街",
+    "level": "N4",
+    "meaning": "boulevard / street / town",
+    "meaning_id": "jalan raya / jalan / kota",
+    "on_yomi": "ガイ、カイ",
+    "kun_yomi": "machi",
+    "mnemonic_scene": "a person walking through a town with two mounds",
+    "radical": {
+      "character": "行",
+      "name": "go",
+      "name_id": "pergi",
+      "radical_number": 144,
+      "stroke_count": 6,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "行",
+        "role": "semantic",
+        "meaning": "walk / street movement",
+        "position": "left"
+      },
+      {
+        "character": "圭",
+        "role": "phonetic",
+        "reading_hint": "ケイ/ガイ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "街",
+      "商店街"
+    ]
+  },
+  {
+    "kanji": "各",
+    "level": "N4",
+    "meaning": "each / every / respective",
+    "meaning_id": "masing-masing / setiap / tersendiri",
+    "on_yomi": "カク",
+    "kun_yomi": "ono.ono",
+    "mnemonic_scene": "a mouth under a roof, each person speaking",
+    "radical": {
+      "character": "口",
+      "name": "mouth",
+      "name_id": "mulut",
+      "radical_number": 30,
+      "stroke_count": 3,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "夂",
+        "role": "semantic",
+        "meaning": "go / each going separately",
+        "position": "top"
+      },
+      {
+        "character": "口",
+        "role": "semantic",
+        "meaning": "mouth / individual voice",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "各",
+      "各自"
+    ]
+  },
+  {
+    "kanji": "覚",
+    "level": "N4",
+    "meaning": "memorize / learn / remember",
+    "meaning_id": "menghafal / belajar / mengingat",
+    "on_yomi": "カク",
+    "kun_yomi": "obo.eru、sa.meru",
+    "mnemonic_scene": "eyes opening to see and remember",
+    "radical": {
+      "character": "見",
+      "name": "see",
+      "name_id": "melihat",
+      "radical_number": 147,
+      "stroke_count": 7,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "学",
+        "role": "phonetic",
+        "reading_hint": "ガク/カク",
+        "position": "top"
+      },
+      {
+        "character": "見",
+        "role": "semantic",
+        "meaning": "see / perceive to remember",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "覚える",
+      "感覚"
+    ]
+  },
+  {
+    "kanji": "完",
+    "level": "N4",
+    "meaning": "perfect / complete / finish",
+    "meaning_id": "sempurna / lengkap / selesai",
+    "on_yomi": "カン",
+    "kun_yomi": "",
+    "mnemonic_scene": "a roof covering a complete house",
+    "radical": {
+      "character": "宀",
+      "name": "roof",
+      "name_id": "atap",
+      "radical_number": 40,
+      "stroke_count": 3,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "宀",
+        "role": "semantic",
+        "meaning": "roof / shelter completed",
+        "position": "top"
+      },
+      {
+        "character": "元",
+        "role": "phonetic",
+        "reading_hint": "ゲン/カン",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "完成",
+      "完全"
+    ]
+  },
+  {
+    "kanji": "官",
+    "level": "N4",
+    "meaning": "bureaucrat / official / government",
+    "meaning_id": "birokrat / pejabat / pemerintah",
+    "on_yomi": "カン",
+    "kun_yomi": "",
+    "mnemonic_scene": "two mouths under a roof governing officials",
+    "radical": {
+      "character": "宀",
+      "name": "roof",
+      "name_id": "atap",
+      "radical_number": 40,
+      "stroke_count": 3,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "宀",
+        "role": "semantic",
+        "meaning": "roof / government building",
+        "position": "top"
+      },
+      {
+        "character": "㠯",
+        "role": "phonetic",
+        "reading_hint": "イ/カン",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "官",
+      "官僚"
+    ]
+  },
+  {
+    "kanji": "管",
+    "level": "N4",
+    "meaning": "pipe / tube / manage",
+    "meaning_id": "pipa / tabung / mengelola",
+    "on_yomi": "カン",
+    "kun_yomi": "kuda.saku",
+    "mnemonic_scene": "bamboo pipes used to manage water flow",
+    "radical": {
+      "character": "竹",
+      "name": "bamboo",
+      "name_id": "bambu",
+      "radical_number": 118,
+      "stroke_count": 6,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "⺮",
+        "role": "semantic",
+        "meaning": "bamboo / pipe material",
+        "position": "top"
+      },
+      {
+        "character": "官",
+        "role": "phonetic",
+        "reading_hint": "カン",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "管理",
+      "保管"
+    ]
+  },
+  {
+    "kanji": "関",
+    "level": "N4",
+    "meaning": "connection / barrier / gateway",
+    "meaning_id": "hubungan / penghalang / gerbang",
+    "on_yomi": "カン",
+    "kun_yomi": "seki、kakawa.ru",
+    "mnemonic_scene": "a gate with threads connecting both sides",
+    "radical": {
+      "character": "門",
+      "name": "gate",
+      "name_id": "gerbang",
+      "radical_number": 169,
+      "stroke_count": 8,
+      "position": "enclosure"
+    },
+    "components": [
+      {
+        "character": "門",
+        "role": "semantic",
+        "meaning": "gate / barrier",
+        "position": "enclosure"
+      },
+      {
+        "character": "関",
+        "role": "phonetic",
+        "reading_hint": "カン",
+        "position": "inside"
+      }
+    ],
+    "example_words": [
+      "関係",
+      "関心"
+    ]
+  },
+  {
+    "kanji": "観",
+    "level": "N4",
+    "meaning": "outlook / view / observe",
+    "meaning_id": "pandangan / melihat / mengamati",
+    "on_yomi": "カン",
+    "kun_yomi": "mi.ru",
+    "mnemonic_scene": "seeing a pheasant with keen observation",
+    "radical": {
+      "character": "見",
+      "name": "see",
+      "name_id": "melihat",
+      "radical_number": 147,
+      "stroke_count": 7,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "雚",
+        "role": "phonetic",
+        "reading_hint": "カン",
+        "position": "left"
+      },
+      {
+        "character": "見",
+        "role": "semantic",
+        "meaning": "see / observe",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "観察",
+      "観光"
+    ]
+  },
+  {
+    "kanji": "願",
+    "level": "N4",
+    "meaning": "petition / request / wish",
+    "meaning_id": "permohonan / permintaan / harapan",
+    "on_yomi": "ガン",
+    "kun_yomi": "nega.u",
+    "mnemonic_scene": "a head with a page praying for a wish",
+    "radical": {
+      "character": "頁",
+      "name": "leaf",
+      "name_id": "daun",
+      "radical_number": 181,
+      "stroke_count": 9,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "原",
+        "role": "phonetic",
+        "reading_hint": "ゲン/ガン",
+        "position": "left"
+      },
+      {
+        "character": "頁",
+        "role": "semantic",
+        "meaning": "head / page of prayer",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "願う",
+      "志願"
+    ]
+  },
+  {
+    "kanji": "希",
+    "level": "N4",
+    "meaning": "hope / beg / rare",
+    "meaning_id": "harapan / memohon / langka",
+    "on_yomi": "キ、ケ",
+    "kun_yomi": "mare",
+    "mnemonic_scene": "cloth with rare patterns, hoped to be found",
+    "radical": {
+      "character": "巾",
+      "name": "turban",
+      "name_id": "sorban",
+      "radical_number": 50,
+      "stroke_count": 3,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "乂",
+        "role": "phonetic",
+        "reading_hint": "ガイ/キ",
+        "position": "top"
+      },
+      {
+        "character": "布",
+        "role": "semantic",
+        "meaning": "cloth / rare fabric",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "希望",
+      "希少"
+    ]
+  },
+  {
+    "kanji": "季",
+    "level": "N4",
+    "meaning": "season / period",
+    "meaning_id": "musim / periode",
+    "on_yomi": "キ",
+    "kun_yomi": "",
+    "mnemonic_scene": "grain growing through the four seasons",
+    "radical": {
+      "character": "子",
+      "name": "child",
+      "name_id": "anak",
+      "radical_number": 39,
+      "stroke_count": 3,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "禾",
+        "role": "semantic",
+        "meaning": "grain / seasonal harvest",
+        "position": "top"
+      },
+      {
+        "character": "子",
+        "role": "phonetic",
+        "reading_hint": "シ/キ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "季節",
+      "四季"
+    ]
+  },
+  {
+    "kanji": "紀",
+    "level": "N4",
+    "meaning": "chronicle / account / record",
+    "meaning_id": "kronik / catatan / rekaman",
+    "on_yomi": "キ",
+    "kun_yomi": "",
+    "mnemonic_scene": "silk threads recording history",
+    "radical": {
+      "character": "糸",
+      "name": "silk",
+      "name_id": "sutra",
+      "radical_number": 120,
+      "stroke_count": 6,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "糸",
+        "role": "semantic",
+        "meaning": "silk / thread of history",
+        "position": "left"
+      },
+      {
+        "character": "己",
+        "role": "phonetic",
+        "reading_hint": "キ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "世紀",
+      "紀元"
+    ]
+  },
+  {
+    "kanji": "喜",
+    "level": "N4",
+    "meaning": "rejoice / pleasure / be pleased",
+    "meaning_id": "bersukacita / senang / gembira",
+    "on_yomi": "キ",
+    "kun_yomi": "yoroko.bu、yoroko.basu",
+    "mnemonic_scene": "a drum and mouth celebrating joy",
+    "radical": {
+      "character": "口",
+      "name": "mouth",
+      "name_id": "mulut",
+      "radical_number": 30,
+      "stroke_count": 3,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "壴",
+        "role": "phonetic",
+        "reading_hint": "チュウ/キ",
+        "position": "top"
+      },
+      {
+        "character": "口",
+        "role": "semantic",
+        "meaning": "mouth / joyful expression",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "喜ぶ",
+      "喜び"
+    ]
+  },
+  {
+    "kanji": "旗",
+    "level": "N4",
+    "meaning": "flag / banner",
+    "meaning_id": "bendera / panji-panji",
+    "on_yomi": "キ",
+    "kun_yomi": "hata",
+    "mnemonic_scene": "a square flag with its pole waving",
+    "radical": {
+      "character": "方",
+      "name": "direction",
+      "name_id": "arah",
+      "radical_number": 70,
+      "stroke_count": 4,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "方",
+        "role": "semantic",
+        "meaning": "direction / flag pole",
+        "position": "left"
+      },
+      {
+        "character": "其",
+        "role": "phonetic",
+        "reading_hint": "キ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "旗",
+      "国旗"
+    ]
+  },
+  {
+    "kanji": "器",
+    "level": "N4",
+    "meaning": "utensil / vessel / container",
+    "meaning_id": "peralatan / wadah / kontainer",
+    "on_yomi": "キ",
+    "kun_yomi": "utsuwa",
+    "mnemonic_scene": "four mouths around a dog guarding vessels",
+    "radical": {
+      "character": "口",
+      "name": "mouth",
+      "name_id": "mulut",
+      "radical_number": 30,
+      "stroke_count": 3,
+      "position": "enclosure"
+    },
+    "components": [
+      {
+        "character": "口",
+        "role": "semantic",
+        "meaning": "mouth / container opening",
+        "position": "four corners"
+      },
+      {
+        "character": "犬",
+        "role": "phonetic",
+        "reading_hint": "ケン/キ",
+        "position": "center"
+      }
+    ],
+    "example_words": [
+      "器",
+      "食器"
+    ]
+  },
+  {
+    "kanji": "機",
+    "level": "N4",
+    "meaning": "machine / mechanism / opportunity",
+    "meaning_id": "mesin / mekanisme / kesempatan",
+    "on_yomi": "キ",
+    "kun_yomi": "hata",
+    "mnemonic_scene": "a wooden loom creating opportunities",
+    "radical": {
+      "character": "木",
+      "name": "tree",
+      "name_id": "pohon",
+      "radical_number": 75,
+      "stroke_count": 4,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "木",
+        "role": "semantic",
+        "meaning": "wood / mechanical device",
+        "position": "left"
+      },
+      {
+        "character": "幾",
+        "role": "phonetic",
+        "reading_hint": "キ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "機械",
+      "飛行機"
+    ]
+  },
+  {
+    "kanji": "議",
+    "level": "N4",
+    "meaning": "deliberation / discussion / debate",
+    "meaning_id": "musyawarah / diskusi / perdebatan",
+    "on_yomi": "ギ",
+    "kun_yomi": "",
+    "mnemonic_scene": "words spoken in a formal discussion",
+    "radical": {
+      "character": "言",
+      "name": "say",
+      "name_id": "berkata",
+      "radical_number": 149,
+      "stroke_count": 7,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "訁",
+        "role": "semantic",
+        "meaning": "words / spoken debate",
+        "position": "left"
+      },
+      {
+        "character": "義",
+        "role": "phonetic",
+        "reading_hint": "ギ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "議論",
+      "会議"
+    ]
+  },
+  {
+    "kanji": "求",
+    "level": "N4",
+    "meaning": "request / seek / demand",
+    "meaning_id": "meminta / mencari / menuntut",
+    "on_yomi": "キュウ",
+    "kun_yomi": "moto.meru",
+    "mnemonic_scene": "water flowing toward something being sought",
+    "radical": {
+      "character": "水",
+      "name": "water",
+      "name_id": "air",
+      "radical_number": 85,
+      "stroke_count": 4,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "求",
+        "role": "both",
+        "meaning": "seek / request / search",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "求める",
+      "要求"
+    ]
+  },
+  {
+    "kanji": "泣",
+    "level": "N4",
+    "meaning": "cry / weep / moan",
+    "meaning_id": "menangis / menangis / merintih",
+    "on_yomi": "キュウ",
+    "kun_yomi": "na.ku",
+    "mnemonic_scene": "water drops from eyes when crying",
+    "radical": {
+      "character": "水",
+      "name": "water",
+      "name_id": "air",
+      "radical_number": 85,
+      "stroke_count": 4,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "氵",
+        "role": "semantic",
+        "meaning": "water / tears",
+        "position": "left"
+      },
+      {
+        "character": "立",
+        "role": "phonetic",
+        "reading_hint": "リツ/キュウ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "泣く",
+      "泣き声"
+    ]
+  },
+  {
+    "kanji": "救",
+    "level": "N4",
+    "meaning": "salvation / save / help",
+    "meaning_id": "penyelamatan / menyelamatkan / membantu",
+    "on_yomi": "キュウ",
+    "kun_yomi": "suku.u",
+    "mnemonic_scene": "a hand reaching to save someone from water",
+    "radical": {
+      "character": "攴",
+      "name": "rap",
+      "name_id": "ketukan",
+      "radical_number": 66,
+      "stroke_count": 4,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "求",
+        "role": "phonetic",
+        "reading_hint": "キュウ",
+        "position": "left"
+      },
+      {
+        "character": "攵",
+        "role": "semantic",
+        "meaning": "strike / action to save",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "救う",
+      "救助"
+    ]
+  },
+  {
+    "kanji": "給",
+    "level": "N4",
+    "meaning": "salary / supply / provide",
+    "meaning_id": "gaji / pasokan / menyediakan",
+    "on_yomi": "キュウ",
+    "kun_yomi": "tama.u",
+    "mnemonic_scene": "silk threads given as salary payment",
+    "radical": {
+      "character": "糸",
+      "name": "silk",
+      "name_id": "sutra",
+      "radical_number": 120,
+      "stroke_count": 6,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "糸",
+        "role": "semantic",
+        "meaning": "silk / valuable payment",
+        "position": "left"
+      },
+      {
+        "character": "合",
+        "role": "phonetic",
+        "reading_hint": "ゴウ/キュウ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "給料",
+      "支給"
+    ]
+  },
+  {
+    "kanji": "挙",
+    "level": "N4",
+    "meaning": "raise / plan / propose",
+    "meaning_id": "mengangkat / merencanakan / mengusulkan",
+    "on_yomi": "キョ",
+    "kun_yomi": "a.geru、a.garu",
+    "mnemonic_scene": "hands raising something up with effort",
+    "radical": {
+      "character": "手",
+      "name": "hand",
+      "name_id": "tangan",
+      "radical_number": 64,
+      "stroke_count": 4,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "與",
+        "role": "phonetic",
+        "reading_hint": "ヨ/キョ",
+        "position": "top"
+      },
+      {
+        "character": "手",
+        "role": "semantic",
+        "meaning": "hand / lifting action",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "挙げる",
+      "選挙"
+    ]
+  },
+  {
+    "kanji": "漁",
+    "level": "N4",
+    "meaning": "fishing / fishery",
+    "meaning_id": "memancing / perikanan",
+    "on_yomi": "ギョ、リョウ",
+    "kun_yomi": "asa.ru",
+    "mnemonic_scene": "water with fish being caught by hand",
+    "radical": {
+      "character": "水",
+      "name": "water",
+      "name_id": "air",
+      "radical_number": 85,
+      "stroke_count": 4,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "氵",
+        "role": "semantic",
+        "meaning": "water / fishing medium",
+        "position": "left"
+      },
+      {
+        "character": "魚",
+        "role": "semantic",
+        "meaning": "fish / catch",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "漁",
+      "漁業"
+    ]
+  },
+  {
+    "kanji": "共",
+    "level": "N4",
+    "meaning": "together / both / shared",
+    "meaning_id": "bersama / keduanya / berbagi",
+    "on_yomi": "キョウ",
+    "kun_yomi": "tomo.ni、tomo.domo",
+    "mnemonic_scene": "two people sharing the same space",
+    "radical": {
+      "character": "八",
+      "name": "eight",
+      "name_id": "delapan",
+      "radical_number": 12,
+      "stroke_count": 2,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "廿",
+        "role": "phonetic",
+        "reading_hint": "ネン/キョウ",
+        "position": "middle"
+      },
+      {
+        "character": "八",
+        "role": "semantic",
+        "meaning": "divide / share together",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "共に",
+      "公共"
+    ]
+  },
+  {
+    "kanji": "協",
+    "level": "N4",
+    "meaning": "cooperate / help / assist",
+    "meaning_id": "bekerja sama / membantu / menolong",
+    "on_yomi": "キョウ",
+    "kun_yomi": "",
+    "mnemonic_scene": "ten people with strength working together",
+    "radical": {
+      "character": "十",
+      "name": "ten",
+      "name_id": "sepuluh",
+      "radical_number": 24,
+      "stroke_count": 2,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "十",
+        "role": "semantic",
+        "meaning": "ten / many people",
+        "position": "left"
+      },
+      {
+        "character": "協",
+        "role": "phonetic",
+        "reading_hint": "キョウ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "協力",
+      "協会"
+    ]
+  },
+  {
+    "kanji": "鏡",
+    "level": "N4",
+    "meaning": "mirror / looking glass",
+    "meaning_id": "cermin / kaca",
+    "on_yomi": "キョウ、ケイ",
+    "kun_yomi": "kagami",
+    "mnemonic_scene": "metal reflecting a clear scene like a mirror",
+    "radical": {
+      "character": "金",
+      "name": "gold",
+      "name_id": "emas",
+      "radical_number": 167,
+      "stroke_count": 8,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "金",
+        "role": "semantic",
+        "meaning": "metal / reflective surface",
+        "position": "left"
+      },
+      {
+        "character": "竟",
+        "role": "phonetic",
+        "reading_hint": "キョウ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "鏡",
+      "眼鏡"
+    ]
+  },
+  {
+    "kanji": "競",
+    "level": "N4",
+    "meaning": "compete / bid / contest",
+    "meaning_id": "bersaing / menawar / kompetisi",
+    "on_yomi": "キョウ、ケイ",
+    "kun_yomi": "kiso.u、se.ru",
+    "mnemonic_scene": "two brothers competing with standing posture",
+    "radical": {
+      "character": "立",
+      "name": "stand",
+      "name_id": "berdiri",
+      "radical_number": 117,
+      "stroke_count": 5,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "立",
+        "role": "semantic",
+        "meaning": "stand / compete upright",
+        "position": "left"
+      },
+      {
+        "character": "兄",
+        "role": "phonetic",
+        "reading_hint": "ケイ/キョウ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "競う",
+      "競争"
+    ]
+  },
+  {
+    "kanji": "極",
+    "level": "N4",
+    "meaning": "extreme / pole / utmost",
+    "meaning_id": "ekstrim / kutub / paling",
+    "on_yomi": "キョク、ゴク",
+    "kun_yomi": "kiwa.meru、kiwa.maru",
+    "mnemonic_scene": "a tree reaching the extreme height",
+    "radical": {
+      "character": "木",
+      "name": "tree",
+      "name_id": "pohon",
+      "radical_number": 75,
+      "stroke_count": 4,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "木",
+        "role": "semantic",
+        "meaning": "tree / reaching extreme",
+        "position": "left"
+      },
+      {
+        "character": "亟",
+        "role": "phonetic",
+        "reading_hint": "キョク",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "極",
+      "北極"
+    ]
+  },
+  {
+    "kanji": "訓",
+    "level": "N4",
+    "meaning": "instruction / teach / read",
+    "meaning_id": "instruksi / mengajar / membaca",
+    "on_yomi": "クン、キン",
+    "kun_yomi": "oshi.eru、yo.mu",
+    "mnemonic_scene": "words flowing like a river of instruction",
+    "radical": {
+      "character": "言",
+      "name": "say",
+      "name_id": "berkata",
+      "radical_number": 149,
+      "stroke_count": 7,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "訁",
+        "role": "semantic",
+        "meaning": "words / teaching speech",
+        "position": "left"
+      },
+      {
+        "character": "川",
+        "role": "phonetic",
+        "reading_hint": "セン/クン",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "訓",
+      "教訓"
+    ]
+  },
+  {
+    "kanji": "軍",
+    "level": "N4",
+    "meaning": "army / military / troops",
+    "meaning_id": "tentara / militer / pasukan",
+    "on_yomi": "グン",
+    "kun_yomi": "",
+    "mnemonic_scene": "a covered wagon carrying military supplies",
+    "radical": {
+      "character": "車",
+      "name": "vehicle",
+      "name_id": "kendaraan",
+      "radical_number": 159,
+      "stroke_count": 7,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "冖",
+        "role": "semantic",
+        "meaning": "cover / military encampment",
+        "position": "top"
+      },
+      {
+        "character": "車",
+        "role": "semantic",
+        "meaning": "vehicle / military transport",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "軍",
+      "軍隊"
+    ]
+  },
+  {
+    "kanji": "郡",
+    "level": "N4",
+    "meaning": "county / district / region",
+    "meaning_id": "kabupaten / distrik / wilayah",
+    "on_yomi": "グン",
+    "kun_yomi": "kōri",
+    "mnemonic_scene": "a village leader governing a county",
+    "radical": {
+      "character": "邑",
+      "name": "village",
+      "name_id": "desa",
+      "radical_number": 163,
+      "stroke_count": 3,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "君",
+        "role": "phonetic",
+        "reading_hint": "クン/グン",
+        "position": "left"
+      },
+      {
+        "character": "阝",
+        "role": "semantic",
+        "meaning": "village / administrative region",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "郡",
+      "郡部"
+    ]
+  },
+  {
+    "kanji": "径",
+    "level": "N4",
+    "meaning": "diameter / path / way",
+    "meaning_id": "diameter / jalur / cara",
+    "on_yomi": "ケイ",
+    "kun_yomi": "michi、kouji",
+    "mnemonic_scene": "a path through a mountain pass",
+    "radical": {
+      "character": "彳",
+      "name": "step",
+      "name_id": "langkah",
+      "radical_number": 60,
+      "stroke_count": 3,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "彳",
+        "role": "semantic",
+        "meaning": "step / walking path",
+        "position": "left"
+      },
+      {
+        "character": "巠",
+        "role": "phonetic",
+        "reading_hint": "ケイ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "直径",
+      "径"
+    ]
+  },
+  {
+    "kanji": "景",
+    "level": "N4",
+    "meaning": "scenery / view / situation",
+    "meaning_id": "pemandangan / pemandangan / situasi",
+    "on_yomi": "ケイ",
+    "kun_yomi": "",
+    "mnemonic_scene": "the sun shining over a capital city view",
+    "radical": {
+      "character": "日",
+      "name": "sun",
+      "name_id": "matahari",
+      "radical_number": 72,
+      "stroke_count": 4,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "日",
+        "role": "semantic",
+        "meaning": "sun / daylight view",
+        "position": "top"
+      },
+      {
+        "character": "京",
+        "role": "phonetic",
+        "reading_hint": "キョウ/ケイ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "景色",
+      "風景"
+    ]
+  },
+  {
+    "kanji": "芸",
+    "level": "N4",
+    "meaning": "technique / art / craft",
+    "meaning_id": "teknik / seni / kerajinan",
+    "on_yomi": "ゲイ、ウン",
+    "kun_yomi": "",
+    "mnemonic_scene": "grass growing in artistic patterns",
+    "radical": {
+      "character": "艸",
+      "name": "grass",
+      "name_id": "rumput",
+      "radical_number": 140,
+      "stroke_count": 3,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "艹",
+        "role": "semantic",
+        "meaning": "grass / cultivated art",
+        "position": "top"
+      },
+      {
+        "character": "云",
+        "role": "phonetic",
+        "reading_hint": "ウン/ゲイ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "芸術",
+      "芸能"
+    ]
+  },
+  {
+    "kanji": "欠",
+    "level": "N4",
+    "meaning": "lack / gap / fail",
+    "meaning_id": "kekurangan / celah / gagal",
+    "on_yomi": "ケツ、ケン",
+    "kun_yomi": "ka.keru、ka.ku",
+    "mnemonic_scene": "a person yawning, showing lack of energy",
+    "radical": {
+      "character": "欠",
+      "name": "lack",
+      "name_id": "kekurangan",
+      "radical_number": 76,
+      "stroke_count": 4,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "欠",
+        "role": "both",
+        "meaning": "lack / yawn / deficiency",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "欠ける",
+      "欠点"
+    ]
+  },
+  {
+    "kanji": "結",
+    "level": "N4",
+    "meaning": "tie / bind / conclude",
+    "meaning_id": "mengikat / mengikat / menyimpulkan",
+    "on_yomi": "ケツ、ケチ",
+    "kun_yomi": "musu.bu、yu.u",
+    "mnemonic_scene": "silk threads tied in a concluding knot",
+    "radical": {
+      "character": "糸",
+      "name": "silk",
+      "name_id": "sutra",
+      "radical_number": 120,
+      "stroke_count": 6,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "糸",
+        "role": "semantic",
+        "meaning": "silk / thread to tie",
+        "position": "left"
+      },
+      {
+        "character": "吉",
+        "role": "phonetic",
+        "reading_hint": "kich/ケツ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "結ぶ",
+      "結婚"
+    ]
+  },
+  {
+    "kanji": "建",
+    "level": "N4",
+    "meaning": "build / construct / establish",
+    "meaning_id": "membangun / mengonstruksi / mendirikan",
+    "on_yomi": "ケン、コン",
+    "kun_yomi": "ta.teru、ta.tsu",
+    "mnemonic_scene": "a brush drawing plans to build a structure",
+    "radical": {
+      "character": "廴",
+      "name": "long stride",
+      "name_id": "langkah_panjang",
+      "radical_number": 54,
+      "stroke_count": 3,
+      "position": "bottom-left"
+    },
+    "components": [
+      {
+        "character": "聿",
+        "role": "phonetic",
+        "reading_hint": "itsu/ケン",
+        "position": "top-right"
+      },
+      {
+        "character": "廴",
+        "role": "semantic",
+        "meaning": "long stride / construction progress",
+        "position": "bottom-left"
+      }
+    ],
+    "example_words": [
+      "建てる",
+      "建物"
+    ]
+  },
+  {
+    "kanji": "健",
+    "level": "N4",
+    "meaning": "healthy / health / strength",
+    "meaning_id": "sehat / kesehatan / kekuatan",
+    "on_yomi": "ケン",
+    "kun_yomi": "suko.yaka",
+    "mnemonic_scene": "a person building strong health",
+    "radical": {
+      "character": "人",
+      "name": "person",
+      "name_id": "orang",
+      "radical_number": 9,
+      "stroke_count": 2,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "亻",
+        "role": "semantic",
+        "meaning": "person / human health",
+        "position": "left"
+      },
+      {
+        "character": "建",
+        "role": "phonetic",
+        "reading_hint": "ケン",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "健康",
+      "健全"
+    ]
+  },
+  {
+    "kanji": "験",
+    "level": "N4",
+    "meaning": "verification / test / examine",
+    "meaning_id": "verifikasi / ujian / memeriksa",
+    "on_yomi": "ケン、ゲン",
+    "kun_yomi": "tameshi、tamesu",
+    "mnemonic_scene": "a horse being tested for quality",
+    "radical": {
+      "character": "馬",
+      "name": "horse",
+      "name_id": "kuda",
+      "radical_number": 187,
+      "stroke_count": 10,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "馬",
+        "role": "semantic",
+        "meaning": "horse / test subject",
+        "position": "left"
+      },
+      {
+        "character": "僉",
+        "role": "phonetic",
+        "reading_hint": "セン/ケン",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "試験",
+      "経験"
+    ]
+  },
+  {
+    "kanji": "固",
+    "level": "N4",
+    "meaning": "harden / solidify / firm",
+    "meaning_id": "mengeras / memadat / kokoh",
+    "on_yomi": "コ",
+    "kun_yomi": "kata.i、katame.ru",
+    "mnemonic_scene": "a walled enclosure making things solid",
+    "radical": {
+      "character": "囗",
+      "name": "enclosure",
+      "name_id": "lingkaran",
+      "radical_number": 31,
+      "stroke_count": 3,
+      "position": "enclosure"
+    },
+    "components": [
+      {
+        "character": "囗",
+        "role": "semantic",
+        "meaning": "enclosure / make firm",
+        "position": "enclosure"
+      },
+      {
+        "character": "古",
+        "role": "phonetic",
+        "reading_hint": "コ",
+        "position": "inside"
+      }
+    ],
+    "example_words": [
+      "固い",
+      "固定"
+    ]
+  },
+  {
+    "kanji": "功",
+    "level": "N4",
+    "meaning": "achievement / merit / success",
+    "meaning_id": "prestasi / jasa / kesuksesan",
+    "on_yomi": "コウ、ク",
+    "kun_yomi": "isao",
+    "mnemonic_scene": "powerful work leading to achievement",
+    "radical": {
+      "character": "力",
+      "name": "power",
+      "name_id": "kekuatan",
+      "radical_number": 19,
+      "stroke_count": 2,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "工",
+        "role": "phonetic",
+        "reading_hint": "コウ",
+        "position": "left"
+      },
+      {
+        "character": "力",
+        "role": "semantic",
+        "meaning": "power / effort for success",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "功績",
+      "成功"
+    ]
+  },
+  {
+    "kanji": "好",
+    "level": "N4",
+    "meaning": "fond / pleasing / like",
+    "meaning_id": "suka / menyenangkan / menyukai",
+    "on_yomi": "コウ",
+    "kun_yomi": "kon.o.mu、su.ku",
+    "mnemonic_scene": "a woman and child together, pleasing to see",
+    "radical": {
+      "character": "女",
+      "name": "woman",
+      "name_id": "perempuan",
+      "radical_number": 38,
+      "stroke_count": 3,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "女",
+        "role": "semantic",
+        "meaning": "woman / pleasing presence",
+        "position": "left"
+      },
+      {
+        "character": "子",
+        "role": "semantic",
+        "meaning": "child / object of affection",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "好き",
+      "好む"
+    ]
+  },
+  {
+    "kanji": "候",
+    "level": "N4",
+    "meaning": "climate / season / wait",
+    "meaning_id": "iklim / musim / menunggu",
+    "on_yomi": "コウ",
+    "kun_yomi": "sourou",
+    "mnemonic_scene": "a person waiting for the right season",
+    "radical": {
+      "character": "人",
+      "name": "person",
+      "name_id": "orang",
+      "radical_number": 9,
+      "stroke_count": 2,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "亻",
+        "role": "semantic",
+        "meaning": "person / waiting",
+        "position": "left"
+      },
+      {
+        "character": "侯",
+        "role": "phonetic",
+        "reading_hint": "コウ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "気候",
+      "候補"
+    ]
+  },
+  {
+    "kanji": "航",
+    "level": "N4",
+    "meaning": "navigate / sail / cruise",
+    "meaning_id": "berlayar / berlayar / berpesiar",
+    "on_yomi": "コウ",
+    "kun_yomi": "",
+    "mnemonic_scene": "a boat sailing on water",
+    "radical": {
+      "character": "舟",
+      "name": "boat",
+      "name_id": "perahu",
+      "radical_number": 137,
+      "stroke_count": 6,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "舟",
+        "role": "semantic",
+        "meaning": "boat / vessel for sailing",
+        "position": "left"
+      },
+      {
+        "character": "亢",
+        "role": "phonetic",
+        "reading_hint": "コウ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "航海",
+      "航空"
+    ]
+  },
+  {
+    "kanji": "康",
+    "level": "N4",
+    "meaning": "ease / peace / healthy",
+    "meaning_id": "kemudahan / damai / sehat",
+    "on_yomi": "コウ",
+    "kun_yomi": "",
+    "mnemonic_scene": "a house with abundant harvest, peaceful life",
+    "radical": {
+      "character": "广",
+      "name": "dotted cliff",
+      "name_id": "tebing",
+      "radical_number": 53,
+      "stroke_count": 3,
+      "position": "top-left"
+    },
+    "components": [
+      {
+        "character": "广",
+        "role": "semantic",
+        "meaning": "shelter / peaceful dwelling",
+        "position": "top-left"
+      },
+      {
+        "character": "隶",
+        "role": "phonetic",
+        "reading_hint": "タイ/コウ",
+        "position": "inside"
+      }
+    ],
+    "example_words": [
+      "健康",
+      "小康"
+    ]
+  },
+  {
+    "kanji": "告",
+    "level": "N4",
+    "meaning": "tell / announce / report",
+    "meaning_id": "memberitahu / mengumumkan / melaporkan",
+    "on_yomi": "コク",
+    "kun_yomi": "tsu.geru",
+    "mnemonic_scene": "a cow's mouth announcing news",
+    "radical": {
+      "character": "口",
+      "name": "mouth",
+      "name_id": "mulut",
+      "radical_number": 30,
+      "stroke_count": 3,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "牛",
+        "role": "phonetic",
+        "reading_hint": "ギュウ/コク",
+        "position": "top"
+      },
+      {
+        "character": "口",
+        "role": "semantic",
+        "meaning": "mouth / speak out",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "告訴",
+      "広告"
+    ]
+  },
+  {
+    "kanji": "差",
+    "level": "N4",
+    "meaning": "distinction / difference / variation",
+    "meaning_id": "perbedaan / selisih / variasi",
+    "on_yomi": "サ",
+    "kun_yomi": "sa.su",
+    "mnemonic_scene": "sheep horns showing difference in size",
+    "radical": {
+      "character": "工",
+      "name": "craft",
+      "name_id": "kerajinan",
+      "radical_number": 48,
+      "stroke_count": 3,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "工",
+        "role": "phonetic",
+        "reading_hint": "コウ/サ",
+        "position": "top"
+      },
+      {
+        "character": "羊",
+        "role": "semantic",
+        "meaning": "sheep / distinguishing feature",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "差",
+      "時間差"
+    ]
+  },
+  {
+    "kanji": "菜",
+    "level": "N4",
+    "meaning": "vegetable / greens",
+    "meaning_id": "sayuran / sayuran hijau",
+    "on_yomi": "サイ",
+    "kun_yomi": "na",
+    "mnemonic_scene": "grass growing as edible vegetables",
+    "radical": {
+      "character": "艸",
+      "name": "grass",
+      "name_id": "rumput",
+      "radical_number": 140,
+      "stroke_count": 3,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "艹",
+        "role": "semantic",
+        "meaning": "grass / plant",
+        "position": "top"
+      },
+      {
+        "character": "采",
+        "role": "phonetic",
+        "reading_hint": "サイ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "野菜",
+      "菜園"
+    ]
+  },
+  {
+    "kanji": "最",
+    "level": "N4",
+    "meaning": "utmost / most / extreme",
+    "meaning_id": "paling / paling / ekstrem",
+    "on_yomi": "サイ、シュ",
+    "kun_yomi": "motto.mo、tsuma",
+    "mnemonic_scene": "ears hearing the utmost sound",
+    "radical": {
+      "character": "曰",
+      "name": "say",
+      "name_id": "berkata",
+      "radical_number": 73,
+      "stroke_count": 4,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "曰",
+        "role": "phonetic",
+        "reading_hint": "エツ/サイ",
+        "position": "top"
+      },
+      {
+        "character": "取",
+        "role": "semantic",
+        "meaning": "take / utmost effort",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "最も",
+      "最大"
+    ]
+  },
+  {
+    "kanji": "材",
+    "level": "N4",
+    "meaning": "material / timber / talent",
+    "meaning_id": "bahan / kayu / bakat",
+    "on_yomi": "ザイ",
+    "kun_yomi": "",
+    "mnemonic_scene": "wood prepared as building material",
+    "radical": {
+      "character": "木",
+      "name": "tree",
+      "name_id": "pohon",
+      "radical_number": 75,
+      "stroke_count": 4,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "木",
+        "role": "semantic",
+        "meaning": "wood / raw material",
+        "position": "left"
+      },
+      {
+        "character": "才",
+        "role": "phonetic",
+        "reading_hint": "サイ/ザイ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "材料",
+      "人材"
+    ]
+  },
+  {
+    "kanji": "祝",
+    "level": "N4",
+    "meaning": "celebrate / congratulate",
+    "meaning_id": "merayakan / mengucapkan selamat",
+    "on_yomi": "シュク、シュウ",
+    "kun_yomi": "iwa.u",
+    "mnemonic_scene": "an altar with a mouth praying for celebration",
+    "radical": {
+      "character": "示",
+      "name": "altar",
+      "name_id": "altar",
+      "radical_number": 113,
+      "stroke_count": 5,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "示",
+        "role": "semantic",
+        "meaning": "altar / divine blessing",
+        "position": "left"
+      },
+      {
+        "character": "兄",
+        "role": "phonetic",
+        "reading_hint": "ケイ/シュク",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "祝う",
+      "祝日"
+    ]
+  },
+  {
+    "kanji": "順",
+    "level": "N4",
+    "meaning": "obey / order / turn",
+    "meaning_id": "mematuhi / urutan / giliran",
+    "on_yomi": "ジュン",
+    "kun_yomi": "",
+    "mnemonic_scene": "a page with flowing hair in proper order",
+    "radical": {
+      "character": "頁",
+      "name": "leaf",
+      "name_id": "daun",
+      "radical_number": 181,
+      "stroke_count": 9,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "川",
+        "role": "phonetic",
+        "reading_hint": "セン/ジュン",
+        "position": "left"
+      },
+      {
+        "character": "頁",
+        "role": "semantic",
+        "meaning": "head / page in sequence",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "順番",
+      "順序"
+    ]
+  },
+  {
+    "kanji": "手",
+    "level": "N4",
+    "meaning": "hand",
+    "meaning_id": "tangan",
+    "on_yomi": "シュ、ズ",
+    "kun_yomi": "て、た",
+    "mnemonic_scene": "a hand with fingers reaching out to grasp",
+    "radical": {
+      "character": "手",
+      "name": "hand",
+      "name_id": "tangan",
+      "radical_number": 64,
+      "stroke_count": 4,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "手",
+        "role": "semantic",
+        "meaning": "hand",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "手紙",
+      "上手"
+    ]
+  },
+  {
+    "kanji": "言",
+    "level": "N4",
+    "meaning": "say / word",
+    "meaning_id": "mengatakan / kata",
+    "on_yomi": "ゲン、ゴン",
+    "kun_yomi": "い.う、こと",
+    "mnemonic_scene": "words rising from a mouth as speech",
+    "radical": {
+      "character": "言",
+      "name": "speech",
+      "name_id": "ucapan",
+      "radical_number": 149,
+      "stroke_count": 7,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "言",
+        "role": "semantic",
+        "meaning": "speech / words",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "言う",
+      "言葉"
+    ]
+  },
+  {
+    "kanji": "目",
+    "level": "N4",
+    "meaning": "eye",
+    "meaning_id": "mata",
+    "on_yomi": "モク、ボク",
+    "kun_yomi": "め、ま",
+    "mnemonic_scene": "an eye opened wide to look",
+    "radical": {
+      "character": "目",
+      "name": "eye",
+      "name_id": "mata",
+      "radical_number": 109,
+      "stroke_count": 5,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "目",
+        "role": "semantic",
+        "meaning": "eye",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "目",
+      "目的"
+    ]
+  },
+  {
+    "kanji": "思",
+    "level": "N4",
+    "meaning": "think",
+    "meaning_id": "berpikir",
+    "on_yomi": "シ",
+    "kun_yomi": "おも.う",
+    "mnemonic_scene": "a heart working under a field of thoughts",
+    "radical": {
+      "character": "心",
+      "name": "heart",
+      "name_id": "hati",
+      "radical_number": 61,
+      "stroke_count": 4,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "田",
+        "role": "semantic",
+        "meaning": "field / mind space",
+        "position": "top"
+      },
+      {
+        "character": "心",
+        "role": "semantic",
+        "meaning": "heart / feeling",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "思う",
+      "不思議"
+    ]
+  },
+  {
+    "kanji": "家",
+    "level": "N4",
+    "meaning": "house / family",
+    "meaning_id": "rumah / keluarga",
+    "on_yomi": "カ、ケ",
+    "kun_yomi": "いえ、や",
+    "mnemonic_scene": "a roof sheltering a household animal inside a home",
+    "radical": {
+      "character": "宀",
+      "name": "roof",
+      "name_id": "atap",
+      "radical_number": 40,
+      "stroke_count": 3,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "宀",
+        "role": "semantic",
+        "meaning": "roof / house",
+        "position": "top"
+      },
+      {
+        "character": "豕",
+        "role": "semantic",
+        "meaning": "pig / domestic animal",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "家",
+      "家族"
+    ]
+  },
+  {
+    "kanji": "持",
+    "level": "N4",
+    "meaning": "hold / have",
+    "meaning_id": "memegang / memiliki",
+    "on_yomi": "ジ",
+    "kun_yomi": "も.つ",
+    "mnemonic_scene": "a hand holding something carefully at a temple",
+    "radical": {
+      "character": "手",
+      "name": "hand",
+      "name_id": "tangan",
+      "radical_number": 64,
+      "stroke_count": 4,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "扌",
+        "role": "semantic",
+        "meaning": "hand / action",
+        "position": "left"
+      },
+      {
+        "character": "寺",
+        "role": "phonetic",
+        "reading_hint": "ジ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "持つ",
+      "気持ち"
+    ]
+  },
+  {
+    "kanji": "私",
+    "level": "N4",
+    "meaning": "private / I",
+    "meaning_id": "pribadi / saya",
+    "on_yomi": "シ",
+    "kun_yomi": "わたし、わたくし",
+    "mnemonic_scene": "grain kept privately for oneself",
+    "radical": {
+      "character": "禾",
+      "name": "grain",
+      "name_id": "padi-padian",
+      "radical_number": 115,
+      "stroke_count": 5,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "禾",
+        "role": "semantic",
+        "meaning": "grain / harvest",
+        "position": "left"
+      },
+      {
+        "character": "厶",
+        "role": "semantic",
+        "meaning": "private / self",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "私",
+      "私立"
+    ]
+  },
+  {
+    "kanji": "心",
+    "level": "N4",
+    "meaning": "heart / mind",
+    "meaning_id": "hati / pikiran",
+    "on_yomi": "シン",
+    "kun_yomi": "こころ",
+    "mnemonic_scene": "a heart with points of feeling inside",
+    "radical": {
+      "character": "心",
+      "name": "heart",
+      "name_id": "hati",
+      "radical_number": 61,
+      "stroke_count": 4,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "心",
+        "role": "semantic",
+        "meaning": "heart / mind",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "心",
+      "安心"
+    ]
+  },
+  {
+    "kanji": "知",
+    "level": "N4",
+    "meaning": "know / wisdom",
+    "meaning_id": "tahu / kebijaksanaan",
+    "on_yomi": "チ",
+    "kun_yomi": "し.る",
+    "mnemonic_scene": "an arrow and a mouth pointing toward knowledge",
+    "radical": {
+      "character": "矢",
+      "name": "arrow",
+      "name_id": "panah",
+      "radical_number": 111,
+      "stroke_count": 5,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "矢",
+        "role": "semantic",
+        "meaning": "arrow / directness",
+        "position": "left"
+      },
+      {
+        "character": "口",
+        "role": "semantic",
+        "meaning": "mouth / words",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "知る",
+      "知識"
+    ]
+  },
+  {
+    "kanji": "立",
+    "level": "N4",
+    "meaning": "stand / establish",
+    "meaning_id": "berdiri / mendirikan",
+    "on_yomi": "リツ、リュウ",
+    "kun_yomi": "た.つ、た.てる",
+    "mnemonic_scene": "a person standing firmly on the ground",
+    "radical": {
+      "character": "立",
+      "name": "stand",
+      "name_id": "berdiri",
+      "radical_number": 117,
+      "stroke_count": 5,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "立",
+        "role": "semantic",
+        "meaning": "stand",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "立つ",
+      "私立"
+    ]
+  },
+  {
+    "kanji": "物",
+    "level": "N4",
+    "meaning": "thing / object",
+    "meaning_id": "benda / objek",
+    "on_yomi": "ブツ、モツ",
+    "kun_yomi": "もの",
+    "mnemonic_scene": "a cow among various things in the marketplace",
+    "radical": {
+      "character": "牛",
+      "name": "cow",
+      "name_id": "sapi",
+      "radical_number": 93,
+      "stroke_count": 4,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "牜",
+        "role": "semantic",
+        "meaning": "cow / animal",
+        "position": "left"
+      },
+      {
+        "character": "勿",
+        "role": "phonetic",
+        "reading_hint": "ブツ/モツ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "物",
+      "食べ物"
+    ]
+  },
+  {
+    "kanji": "的",
+    "level": "N4",
+    "meaning": "target / -ical",
+    "meaning_id": "target / akhiran sifat",
+    "on_yomi": "テキ",
+    "kun_yomi": "まと",
+    "mnemonic_scene": "a white target marked with a small dot",
+    "radical": {
+      "character": "白",
+      "name": "white",
+      "name_id": "putih",
+      "radical_number": 106,
+      "stroke_count": 5,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "白",
+        "role": "semantic",
+        "meaning": "white / clear mark",
+        "position": "left"
+      },
+      {
+        "character": "勺",
+        "role": "phonetic",
+        "reading_hint": "シャク/テキ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "目的",
+      "日本的"
+    ]
+  },
+  {
+    "kanji": "田",
+    "level": "N4",
+    "meaning": "rice field",
+    "meaning_id": "sawah",
+    "on_yomi": "デン",
+    "kun_yomi": "た",
+    "mnemonic_scene": "a rice field divided into neat plots",
+    "radical": {
+      "character": "田",
+      "name": "field",
+      "name_id": "sawah",
+      "radical_number": 102,
+      "stroke_count": 5,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "田",
+        "role": "semantic",
+        "meaning": "rice field",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "田",
+      "田舎"
+    ]
+  },
+  {
+    "kanji": "世",
+    "level": "N4",
+    "meaning": "generation / world",
+    "meaning_id": "generasi / dunia",
+    "on_yomi": "セイ、セ",
+    "kun_yomi": "よ",
+    "mnemonic_scene": "generations linked together across the world",
+    "radical": {
+      "character": "一",
+      "name": "one",
+      "name_id": "satu",
+      "radical_number": 1,
+      "stroke_count": 1,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "一",
+        "role": "semantic",
+        "meaning": "one / shared line",
+        "position": "top"
+      },
+      {
+        "character": "廿",
+        "role": "semantic",
+        "meaning": "many generations",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "世界",
+      "世話"
+    ]
+  },
+  {
+    "kanji": "死",
+    "level": "N4",
+    "meaning": "death",
+    "meaning_id": "kematian",
+    "on_yomi": "シ",
+    "kun_yomi": "し.ぬ",
+    "mnemonic_scene": "bones left behind at the end of life",
+    "radical": {
+      "character": "歹",
+      "name": "death",
+      "name_id": "kematian",
+      "radical_number": 78,
+      "stroke_count": 4,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "歹",
+        "role": "semantic",
+        "meaning": "death / remains",
+        "position": "left"
+      },
+      {
+        "character": "匕",
+        "role": "semantic",
+        "meaning": "person fallen down",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "死ぬ",
+      "死亡"
+    ]
+  },
+  {
+    "kanji": "無",
+    "level": "N4",
+    "meaning": "nothing / none",
+    "meaning_id": "tidak ada / tanpa",
+    "on_yomi": "ム、ブ",
+    "kun_yomi": "な.い",
+    "mnemonic_scene": "fire leaving nothing behind",
+    "radical": {
+      "character": "火",
+      "name": "fire",
+      "name_id": "api",
+      "radical_number": 86,
+      "stroke_count": 4,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "𠂉",
+        "role": "semantic",
+        "meaning": "person / action",
+        "position": "top"
+      },
+      {
+        "character": "灬",
+        "role": "semantic",
+        "meaning": "fire / burned away",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "無い",
+      "無料"
+    ]
+  },
+  {
+    "kanji": "強",
+    "level": "N4",
+    "meaning": "strong",
+    "meaning_id": "kuat",
+    "on_yomi": "キョウ、ゴウ",
+    "kun_yomi": "つよ.い、し.いる",
+    "mnemonic_scene": "a bow pulled strongly beside an insect-like form",
+    "radical": {
+      "character": "弓",
+      "name": "bow",
+      "name_id": "busur",
+      "radical_number": 57,
+      "stroke_count": 3,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "弓",
+        "role": "semantic",
+        "meaning": "bow / force",
+        "position": "left"
+      },
+      {
+        "character": "虫",
+        "role": "semantic",
+        "meaning": "creature / energy",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "強い",
+      "勉強"
+    ]
+  },
+  {
+    "kanji": "教",
+    "level": "N4",
+    "meaning": "teach",
+    "meaning_id": "mengajar",
+    "on_yomi": "キョウ",
+    "kun_yomi": "おし.える、おそ.わる",
+    "mnemonic_scene": "an elder guiding a child with a teaching stick",
+    "radical": {
+      "character": "攴",
+      "name": "rap",
+      "name_id": "ketukan",
+      "radical_number": 66,
+      "stroke_count": 4,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "孝",
+        "role": "semantic",
+        "meaning": "filial duty / learning",
+        "position": "left"
+      },
+      {
+        "character": "攵",
+        "role": "semantic",
+        "meaning": "strike / guide",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "教える",
+      "教室"
+    ]
+  },
+  {
+    "kanji": "野",
+    "level": "N4",
+    "meaning": "field / plains",
+    "meaning_id": "ladang / dataran",
+    "on_yomi": "ヤ、ショ",
+    "kun_yomi": "の",
+    "mnemonic_scene": "a village field stretching into open plains",
+    "radical": {
+      "character": "里",
+      "name": "village",
+      "name_id": "desa",
+      "radical_number": 166,
+      "stroke_count": 7,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "里",
+        "role": "semantic",
+        "meaning": "village / field",
+        "position": "left"
+      },
+      {
+        "character": "予",
+        "role": "phonetic",
+        "reading_hint": "ヨ/ヤ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "野菜",
+      "野球"
+    ]
+  },
+  {
+    "kanji": "正",
+    "level": "N4",
+    "meaning": "correct / right",
+    "meaning_id": "benar / tepat",
+    "on_yomi": "セイ、ショウ",
+    "kun_yomi": "ただ.しい、まさ",
+    "mnemonic_scene": "a foot stopping exactly on the correct line",
+    "radical": {
+      "character": "止",
+      "name": "stop",
+      "name_id": "berhenti",
+      "radical_number": 77,
+      "stroke_count": 4,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "一",
+        "role": "semantic",
+        "meaning": "one / straight line",
+        "position": "top"
+      },
+      {
+        "character": "止",
+        "role": "semantic",
+        "meaning": "stop / foot",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "正しい",
+      "正月"
+    ]
+  },
+  {
+    "kanji": "使",
+    "level": "N4",
+    "meaning": "use / messenger",
+    "meaning_id": "menggunakan / utusan",
+    "on_yomi": "シ",
+    "kun_yomi": "つか.う",
+    "mnemonic_scene": "a person using a tool as a messenger",
+    "radical": {
+      "character": "人",
+      "name": "person",
+      "name_id": "orang",
+      "radical_number": 9,
+      "stroke_count": 2,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "亻",
+        "role": "semantic",
+        "meaning": "person",
+        "position": "left"
+      },
+      {
+        "character": "吏",
+        "role": "phonetic",
+        "reading_hint": "リ/シ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "使う",
+      "大使"
+    ]
+  },
+  {
+    "kanji": "考",
+    "level": "N4",
+    "meaning": "consider / think",
+    "meaning_id": "mempertimbangkan / berpikir",
+    "on_yomi": "コウ",
+    "kun_yomi": "かんが.える",
+    "mnemonic_scene": "an elder bending over to consider deeply",
+    "radical": {
+      "character": "老",
+      "name": "old",
+      "name_id": "tua",
+      "radical_number": 125,
+      "stroke_count": 6,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "耂",
+        "role": "semantic",
+        "meaning": "old person / wisdom",
+        "position": "top"
+      },
+      {
+        "character": "丂",
+        "role": "phonetic",
+        "reading_hint": "コウ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "考える",
+      "参考"
+    ]
+  },
+  {
+    "kanji": "界",
+    "level": "N4",
+    "meaning": "world / boundary",
+    "meaning_id": "dunia / batas",
+    "on_yomi": "カイ",
+    "kun_yomi": "",
+    "mnemonic_scene": "a field divided into boundaries between worlds",
+    "radical": {
+      "character": "田",
+      "name": "field",
+      "name_id": "sawah",
+      "radical_number": 102,
+      "stroke_count": 5,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "田",
+        "role": "semantic",
+        "meaning": "field / territory",
+        "position": "top"
+      },
+      {
+        "character": "介",
+        "role": "phonetic",
+        "reading_hint": "カイ",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "世界",
+      "業界"
+    ]
+  },
+  {
+    "kanji": "別",
+    "level": "N4",
+    "meaning": "separate / different",
+    "meaning_id": "terpisah / berbeda",
+    "on_yomi": "ベツ",
+    "kun_yomi": "わか.れる",
+    "mnemonic_scene": "a knife cutting things apart into separate groups",
+    "radical": {
+      "character": "刀",
+      "name": "knife",
+      "name_id": "pisau",
+      "radical_number": 18,
+      "stroke_count": 2,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "另",
+        "role": "semantic",
+        "meaning": "another / separate",
+        "position": "left"
+      },
+      {
+        "character": "刂",
+        "role": "semantic",
+        "meaning": "knife / cut",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "別",
+      "特別"
+    ]
+  },
+  {
+    "kanji": "元",
+    "level": "N4",
+    "meaning": "origin / former",
+    "meaning_id": "asal / mantan",
+    "on_yomi": "ゲン、ガン",
+    "kun_yomi": "もと",
+    "mnemonic_scene": "legs standing at the origin point",
+    "radical": {
+      "character": "儿",
+      "name": "legs",
+      "name_id": "kaki",
+      "radical_number": 10,
+      "stroke_count": 2,
+      "position": "bottom"
+    },
+    "components": [
+      {
+        "character": "二",
+        "role": "semantic",
+        "meaning": "two lines / beginning",
+        "position": "top"
+      },
+      {
+        "character": "儿",
+        "role": "semantic",
+        "meaning": "legs / base",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "元気",
+      "地元"
+    ]
+  },
+  {
+    "kanji": "以",
+    "level": "N4",
+    "meaning": "by means of / since",
+    "meaning_id": "dengan / sejak",
+    "on_yomi": "イ",
+    "kun_yomi": "もっ.て",
+    "mnemonic_scene": "a person using a small mark as a means",
+    "radical": {
+      "character": "人",
+      "name": "person",
+      "name_id": "orang",
+      "radical_number": 9,
+      "stroke_count": 2,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "厶",
+        "role": "semantic",
+        "meaning": "private mark / means",
+        "position": "left"
+      },
+      {
+        "character": "人",
+        "role": "semantic",
+        "meaning": "person",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "以上",
+      "以内"
+    ]
+  },
+  {
+    "kanji": "安",
+    "level": "N4",
+    "meaning": "cheap / peaceful",
+    "meaning_id": "murah / tenang",
+    "on_yomi": "アン",
+    "kun_yomi": "やす.い",
+    "mnemonic_scene": "a woman resting safely under a roof",
+    "radical": {
+      "character": "宀",
+      "name": "roof",
+      "name_id": "atap",
+      "radical_number": 40,
+      "stroke_count": 3,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "宀",
+        "role": "semantic",
+        "meaning": "roof / shelter",
+        "position": "top"
+      },
+      {
+        "character": "女",
+        "role": "semantic",
+        "meaning": "woman / calm household",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "安い",
+      "安心"
+    ]
+  },
+  {
+    "kanji": "近",
+    "level": "N4",
+    "meaning": "near",
+    "meaning_id": "dekat",
+    "on_yomi": "キン、コン",
+    "kun_yomi": "ちか.い",
+    "mnemonic_scene": "walking with an axe-shaped marker nearby",
+    "radical": {
+      "character": "辵",
+      "name": "walk",
+      "name_id": "berjalan",
+      "radical_number": 162,
+      "stroke_count": 3,
+      "position": "left-bottom"
+    },
+    "components": [
+      {
+        "character": "斤",
+        "role": "phonetic",
+        "reading_hint": "キン",
+        "position": "inside"
+      },
+      {
+        "character": "辶",
+        "role": "semantic",
+        "meaning": "movement / road",
+        "position": "left-bottom"
+      }
+    ],
+    "example_words": [
+      "近い",
+      "最近"
+    ]
+  },
+  {
+    "kanji": "真",
+    "level": "N4",
+    "meaning": "true / real",
+    "meaning_id": "benar / nyata",
+    "on_yomi": "シン",
+    "kun_yomi": "ま",
+    "mnemonic_scene": "an eye looking straight at the real thing",
+    "radical": {
+      "character": "目",
+      "name": "eye",
+      "name_id": "mata",
+      "radical_number": 109,
+      "stroke_count": 5,
+      "position": "middle"
+    },
+    "components": [
+      {
+        "character": "十",
+        "role": "semantic",
+        "meaning": "complete / full",
+        "position": "top"
+      },
+      {
+        "character": "目",
+        "role": "semantic",
+        "meaning": "eye / truth seen",
+        "position": "middle"
+      },
+      {
+        "character": "八",
+        "role": "semantic",
+        "meaning": "spread / reveal",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "写真",
+      "真面目"
+    ]
+  },
+  {
+    "kanji": "少",
+    "level": "N4",
+    "meaning": "few / little",
+    "meaning_id": "sedikit",
+    "on_yomi": "ショウ",
+    "kun_yomi": "すく.ない、すこ.し",
+    "mnemonic_scene": "small drops showing only a little amount",
+    "radical": {
+      "character": "小",
+      "name": "small",
+      "name_id": "kecil",
+      "radical_number": 42,
+      "stroke_count": 3,
+      "position": "top"
+    },
+    "components": [
+      {
+        "character": "小",
+        "role": "semantic",
+        "meaning": "small",
+        "position": "top"
+      },
+      {
+        "character": "丿",
+        "role": "semantic",
+        "meaning": "small stroke / little more",
+        "position": "bottom"
+      }
+    ],
+    "example_words": [
+      "少し",
+      "少ない"
+    ]
+  },
+  {
+    "kanji": "終",
+    "level": "N4",
+    "meaning": "end / finish",
+    "meaning_id": "akhir / selesai",
+    "on_yomi": "シュウ",
+    "kun_yomi": "お.わる、お.える",
+    "mnemonic_scene": "a thread reaching the winter end of the year",
+    "radical": {
+      "character": "糸",
+      "name": "thread",
+      "name_id": "benang",
+      "radical_number": 120,
+      "stroke_count": 6,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "糸",
+        "role": "semantic",
+        "meaning": "thread / continuation",
+        "position": "left"
+      },
+      {
+        "character": "冬",
+        "role": "phonetic",
+        "reading_hint": "トウ/シュウ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "終わる",
+      "終電"
+    ]
+  },
+  {
+    "kanji": "音",
+    "level": "N4",
+    "meaning": "sound",
+    "meaning_id": "suara",
+    "on_yomi": "オン、イン",
+    "kun_yomi": "おと、ね",
+    "mnemonic_scene": "sound rising from words and a mouth",
+    "radical": {
+      "character": "音",
+      "name": "sound",
+      "name_id": "suara",
+      "radical_number": 180,
+      "stroke_count": 9,
+      "position": "full"
+    },
+    "components": [
+      {
+        "character": "音",
+        "role": "semantic",
+        "meaning": "sound",
+        "position": "full"
+      }
+    ],
+    "example_words": [
+      "音",
+      "音楽"
+    ]
+  },
+  {
+    "kanji": "道",
+    "level": "N4",
+    "meaning": "road / way",
+    "meaning_id": "jalan / cara",
+    "on_yomi": "ドウ、トウ",
+    "kun_yomi": "みち",
+    "mnemonic_scene": "walking along a road led by a head",
+    "radical": {
+      "character": "辵",
+      "name": "walk",
+      "name_id": "berjalan",
+      "radical_number": 162,
+      "stroke_count": 3,
+      "position": "left-bottom"
+    },
+    "components": [
+      {
+        "character": "首",
+        "role": "phonetic",
+        "reading_hint": "シュ/ドウ",
+        "position": "inside"
+      },
+      {
+        "character": "辶",
+        "role": "semantic",
+        "meaning": "movement / road",
+        "position": "left-bottom"
+      }
+    ],
+    "example_words": [
+      "道",
+      "北海道"
+    ]
+  },
+  {
+    "kanji": "親",
+    "level": "N4",
+    "meaning": "parent / intimate",
+    "meaning_id": "orang tua / dekat",
+    "on_yomi": "シン",
+    "kun_yomi": "おや、した.しい",
+    "mnemonic_scene": "a parent standing in a tree watching closely",
+    "radical": {
+      "character": "見",
+      "name": "see",
+      "name_id": "melihat",
+      "radical_number": 147,
+      "stroke_count": 7,
+      "position": "right"
+    },
+    "components": [
+      {
+        "character": "立",
+        "role": "semantic",
+        "meaning": "stand",
+        "position": "top-left"
+      },
+      {
+        "character": "木",
+        "role": "semantic",
+        "meaning": "tree / family line",
+        "position": "bottom-left"
+      },
+      {
+        "character": "見",
+        "role": "semantic",
+        "meaning": "see / watch over",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "親",
+      "親切"
+    ]
+  },
+  {
+    "kanji": "始",
+    "level": "N4",
+    "meaning": "begin / start",
+    "meaning_id": "mulai",
+    "on_yomi": "シ",
+    "kun_yomi": "はじ.める、はじ.まる",
+    "mnemonic_scene": "a woman opening her mouth to begin",
+    "radical": {
+      "character": "女",
+      "name": "woman",
+      "name_id": "perempuan",
+      "radical_number": 38,
+      "stroke_count": 3,
+      "position": "left"
+    },
+    "components": [
+      {
+        "character": "女",
+        "role": "semantic",
+        "meaning": "woman",
+        "position": "left"
+      },
+      {
+        "character": "台",
+        "role": "phonetic",
+        "reading_hint": "ダイ/シ",
+        "position": "right"
+      }
+    ],
+    "example_words": [
+      "始める",
+      "開始"
+    ]
+  }
+]

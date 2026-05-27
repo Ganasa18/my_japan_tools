@@ -1,0 +1,167 @@
+name: my_japan_tools
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+  # Dependency Injection
+  get_it: ^7.6.7
+
+  # UI Related
+  animate_do: 3.3.4
+  animations: ^2.0.7
+  flutter_svg: ^2.0.10+1
+  google_fonts: ^6.3.3
+  flutter_screenutil: ^5.6.0
+  cached_network_image: ^3.4.0
+  flutter_staggered_grid_view: ^0.6.2
+
+  # HTTP Client
+  dio_smart_retry: ^7.0.1
+  dio: ^5.9.0
+  connectivity_plus: ^6.0.3
+
+  # State Management
+  dartz: ^0.10.1
+  bloc: ^8.1.4
+  flutter_bloc: ^8.1.5
+  equatable: ^2.0.5
+
+  # Storage
+  shared_preferences: ^2.0.16
+
+  # Device Info
+  package_info_plus: ^8.1.3
+
+  # Model
+  json_annotation: ^4.9.0
+  freezed_annotation: ^3.1.0
+
+  # Routing
+  auto_route: ^11.0.0
+
+  # Additional
+  image_picker: ^1.2.1
+  logger: ^2.6.2
+  flutter_launcher_icons: 0.13.1
+  flutter_dotenv: ^5.2.0
+  pin_code_fields: ^8.0.1
+  flutter_secure_storage: ^10.0.0
+  sqflite: ^2.4.2
+  path: ^1.9.0
+  audioplayers: ^6.1.0
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.2.2
+  flutter_onnxruntime: ^1.7.0
+  http: ^1.6.0
+  url_launcher: ^6.3.0
+  crypto: ^3.0.3
+  path_provider: ^2.1.5
+  kana_kit: ^2.1.1
+  kuromoji: ^1.0.5
+  path_drawing: ^1.0.1
+  jp_transliterate: ^1.0.5
+  video_player: ^2.10.1
+  chewie: ^1.11.0
+  file_picker: ^8.1.7
+  google_mlkit_text_recognition: ^0.15.1
+  photo_view: ^0.15.0
+  flutter_image_compress: ^2.0.0
+  archive: ^4.0.9
+  flutter_cache_manager: ^3.4.1
+  youtube_explode_dart: ^3.1.0
+  ffmpeg_kit_flutter_new_min: ^3.1.0
+  record: ^6.2.0
+  audio_waveforms: ^2.0.2
+  just_audio: ^0.10.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^3.0.0
+  json_serializable: ^6.9.4
+  freezed: ^3.2.3
+  build_runner: ^2.10.4
+  auto_route_generator: ^10.4.0
+  change_app_package_name: ^1.5.0
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo_full.png"
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+flutter_gen:
+  output: lib/gen/ # Optional (default: lib/gen/)
+  line_length: 80 # Optional (default: 80)
+  integrations:
+    flutter_svg: true
+# The following section is specific to Flutter packages.
+flutter:
+  generate: true
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/icons/
+    - assets/images/
+    - assets/env/
+    - assets/snackbar/
+    - assets/data/
+    - assets/2d/
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/assets-and-images/#resolution-aware
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/assets-and-images/#from-packages
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+fonts:
+  - family: Poppins
+    fonts:
+      - asset: google_fonts/Poppins-Thin.ttf
+        weight: 100
+      - asset: google_fonts/Poppins-ExtraLight.ttf
+        weight: 200
+      - asset: google_fonts/Poppins-Light.ttf
+        weight: 300
+      - asset: google_fonts/Poppins-Regular.ttf
+        weight: 400
+      - asset: google_fonts/Poppins-Medium.ttf
+        weight: 500
+      - asset: google_fonts/Poppins-SemiBold.ttf
+        weight: 600
+      - asset: google_fonts/Poppins-Bold.ttf
+        weight: 700
+      - asset: google_fonts/Poppins-ExtraBold.ttf
+        weight: 800
+      - asset: google_fonts/Poppins-Black.ttf
+        weight: 900
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/custom-fonts/#from-packages

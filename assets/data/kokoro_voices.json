@@ -1,0 +1,57 @@
+[
+  {
+    "id": "jf_alpha",
+    "name": "Alpha (Female)",
+    "filename": "jf_alpha.pt",
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/main/voices/jf_alpha.pt",
+    "sizeMb": 4.3,
+    "gender": "female",
+    "language": "ja",
+    "badge": "RECOMMENDED · CLEAREST",
+    "recommended": true
+  },
+  {
+    "id": "jf_gongitsune",
+    "name": "Gongitsune (Female)",
+    "filename": "jf_gongitsune.pt",
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/main/voices/jf_gongitsune.pt",
+    "sizeMb": 4.3,
+    "gender": "female",
+    "language": "ja",
+    "badge": "SOFT",
+    "recommended": false
+  },
+  {
+    "id": "jf_nezumi",
+    "name": "Nezumi (Female)",
+    "filename": "jf_nezumi.pt",
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/main/voices/jf_nezumi.pt",
+    "sizeMb": 4.3,
+    "gender": "female",
+    "language": "ja",
+    "badge": "ENERGETIC",
+    "recommended": false
+  },
+  {
+    "id": "jf_tebukuro",
+    "name": "Tebukuro (Female)",
+    "filename": "jf_tebukuro.pt",
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/main/voices/jf_tebukuro.pt",
+    "sizeMb": 4.3,
+    "gender": "female",
+    "language": "ja",
+    "badge": "CALM",
+    "recommended": false
+  },
+  {
+    "id": "jm_kumo",
+    "name": "Kumo (Male)",
+    "filename": "jm_kumo.pt",
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/main/voices/jm_kumo.pt",
+    "sizeMb": 4.3,
+    "gender": "male",
+    "language": "ja",
+    "badge": "DEEP",
+    "recommended": false
+  }
+]
